@@ -16,6 +16,8 @@ def generate_launch_description():
 
     xacro_file = os.path.join(get_package_share_directory(bringup_package), 'description', 'urdf', 'urdf', 'core.urdf.xacro')
     hardware_config_file = os.path.join(get_package_share_directory(bringup_package), 'config', 'hardware_config.yaml')
+    joy_params = os.path.join(get_package_share_directory(bringup_package),'config','joystick_params.yaml')
+
 
     robot_description_raw = Command([
         'xacro ', xacro_file, ' hardware_config_file:=', hardware_config_file
@@ -52,12 +54,24 @@ def generate_launch_description():
         output="screen"
     )
 
+    joy_node = Node(
+            package='joy_linux',
+            executable='joy_linux_node',
+            parameters=[joy_params, 
+            {
+                'use_sim_time': False,
+                'device_filename': '/dev/input/js0',
+            }],
+            output='screen'
+         )
 
-    joystick = IncludeLaunchDescription(
-                PythonLaunchDescriptionSource([os.path.join(
-                    get_package_share_directory(bringup_package),'launch','joystick.launch.py'
-                )]), launch_arguments={'use_sim_time': 'false'}.items()
-    )
+    teleop_node = Node(
+            package='teleop_twist_joy',
+            executable='teleop_node',
+            name='teleop_node',
+            parameters=[joy_params, {'use_sim_time': False}],
+            remappings=[('/cmd_vel','/diff_drive_controller/cmd_vel')]
+         )
 
     imu = IncludeLaunchDescription(
                 PythonLaunchDescriptionSource([os.path.join(
@@ -82,14 +96,15 @@ def generate_launch_description():
         controller_manager,
         joint_broadcaster_spawner,
         diff_drive_spawner,
-        joystick,
+        joy_node,
+        teleop_node,
         imu,
         rplidar
     ])
 
 # To launch 
-# sudo env "PATH=$PATH" "PYTHONPATH=$PYTHONPATH" "LD_LIBRARY_PATH=$LD_LIBRARY_PATH" "AMENT_PREFIX_PATH=$AMENT_PREFIX_PATH" RMW_IMPLEMENTATION=rmw_cyclonedds_cpp ros2 launch robot_bringup bringup.launch.py
-# sudo -E bash -c "source /opt/ros/humble/setup.bash && source ~/Desktop/Ros2_ws/install/setup.bash && ros2 launch slam_toolbox online_async_launch.py"
+# sudo env "PATH=$PATH" "PYTHONPATH=$PYTHONPATH" "LD_LIBRARY_PATH=$LD_LIBRARY_PATH" "AMENT_PREFIX_PATH=$AMENT_PREFIX_PATH" ros2 launch robot_bringup bringup.launch.py
+# sudo -E bash -c "source /opt/ros/humble/setup.bash && source ~/Desktop/Ros2_ws/install/setup.bash && ros2 launch slam_toolbox online_async_launch.py slam_params_file:=./src/robot_bringup/config/default_mapper_params_online_async.yaml use_sim_time:=false"
 
 # To publish cmd_vel
 # ros2 topic pub /diff_drive_controller/cmd_vel geometry_msgs/msg/TwistStamped "{header: {stamp: {sec: 0, nanosec: 0}, frame_id: 'base_link'}, twist: {linear: {x: 0.2, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}}" -r 10

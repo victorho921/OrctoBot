@@ -5,12 +5,15 @@ slam_toolbox:
     solver_plugin: solver_plugins::CeresSolver
     ceres_linear_solver: SPARSE_NORMAL_CHOLESKY
     ceres_preconditioner: SCHUR_JACOBI
-    ceres_trust_strategy: LEVENBERG_MARQUARDT
-    ceres_dogleg_type: TRADITIONAL_DOGLEG
+    # ceres_trust_strategy: LEVENBERG_MARQUARDT
+    # ceres_dogleg_type: TRADITIONAL_DOGLEG
     ceres_loss_function: None
+    # For testing 
+    # ceres_trust_strategy: DOGLEG
+    # ceres_dogleg_type: SUBSPACE_DOGLEG
 
     # ROS Parameters
-    odom_frame: odom
+    odom_frame: /diff_drive_controller/odom
     map_frame: map
     base_frame: base_link
     scan_topic: /scan
