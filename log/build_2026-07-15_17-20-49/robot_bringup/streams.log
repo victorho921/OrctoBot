@@ -1,0 +1,62 @@
+[0.082s] Invoking command in '/home/victor/Desktop/Ros2_ws/build/robot_bringup': CMAKE_PREFIX_PATH=/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble /usr/bin/cmake /home/victor/Desktop/Ros2_ws/src/robot_bringup -DCMAKE_INSTALL_PREFIX=/home/victor/Desktop/Ros2_ws/install/robot_bringup
+[0.479s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.101s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.188s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.497s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.518s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.561s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.621s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.692s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.893s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.930s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[2.069s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.376s] -- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+[2.379s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[2.384s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[2.654s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.040s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.046s] -- Added test 'lint_cmake' to check CMake code style
+[3.051s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.095s] -- Added test 'xmllint' to check XML markup files
+[3.134s] -- Configuring done
+[3.186s] -- Generating done
+[3.199s] -- Build files have been written to: /home/victor/Desktop/Ros2_ws/build/robot_bringup
+[3.226s] Invoked command in '/home/victor/Desktop/Ros2_ws/build/robot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble /usr/bin/cmake /home/victor/Desktop/Ros2_ws/src/robot_bringup -DCMAKE_INSTALL_PREFIX=/home/victor/Desktop/Ros2_ws/install/robot_bringup
+[3.237s] Invoking command in '/home/victor/Desktop/Ros2_ws/build/robot_bringup': CMAKE_PREFIX_PATH=/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/robot_bringup -- -j4 -l4
+[3.417s] Invoked command in '/home/victor/Desktop/Ros2_ws/build/robot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/robot_bringup -- -j4 -l4
+[3.497s] Invoking command in '/home/victor/Desktop/Ros2_ws/build/robot_bringup': CMAKE_PREFIX_PATH=/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble /usr/bin/cmake --install /home/victor/Desktop/Ros2_ws/build/robot_bringup
+[3.589s] -- Install configuration: "RelWithDebInfo"
+[3.591s] -- Execute custom install script
+[3.597s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/launch/bringup.launch.py
+[3.599s] -- Symlinking: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/launch/display.launch.py
+[3.631s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/launch/joystick.launch.py
+[3.633s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/config/controller.yaml
+[3.634s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/config/hardware_config.yaml
+[3.635s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/config/joystick_params.yaml
+[3.638s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/config/joint_names_urdf.yaml
+[3.639s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/meshes/back_caster.STL
+[3.640s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/meshes/base_link.STL
+[3.641s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/meshes/front_caster.STL
+[3.642s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/meshes/left_wheel.STL
+[3.643s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/meshes/right_wheel.STL
+[3.644s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/urdf/core.urdf.xacro
+[3.645s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/urdf/gazebo_control.xacro
+[3.645s] -- Symlinking: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/urdf/lidar.xacro
+[3.728s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/urdf/ros2_control.xacro
+[3.729s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/description/urdf/urdf/urdf.csv
+[3.731s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/ament_index/resource_index/package_run_dependencies/robot_bringup
+[3.732s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/ament_index/resource_index/parent_prefix_path/robot_bringup
+[3.734s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/environment/ament_prefix_path.sh
+[3.735s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/environment/ament_prefix_path.dsv
+[3.736s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/environment/path.sh
+[3.738s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/environment/path.dsv
+[3.739s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/local_setup.bash
+[3.740s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/local_setup.sh
+[3.741s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/local_setup.zsh
+[3.742s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/local_setup.dsv
+[3.742s] -- Symlinking: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/package.dsv
+[3.781s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/ament_index/resource_index/packages/robot_bringup
+[3.782s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/cmake/robot_bringupConfig.cmake
+[3.782s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/cmake/robot_bringupConfig-version.cmake
+[3.784s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/robot_bringup/share/robot_bringup/package.xml
+[3.793s] Invoked command in '/home/victor/Desktop/Ros2_ws/build/robot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble /usr/bin/cmake --install /home/victor/Desktop/Ros2_ws/build/robot_bringup

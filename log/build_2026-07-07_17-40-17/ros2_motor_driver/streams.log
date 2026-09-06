@@ -1,0 +1,58 @@
+[0.081s] Invoking command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver -- -j4 -l4
+[0.195s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.810s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.845s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.024s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.035s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.062s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.101s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.152s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.283s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.290s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.290s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.493s] -- Found rclcpp_lifecycle: 16.0.19 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[2.557s] -- Found hardware_interface: 2.54.0 (/opt/ros/humble/share/hardware_interface/cmake)
+[3.480s] -- Configuring done
+[3.601s] -- Generating done
+[3.636s] -- Build files have been written to: /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver
+[3.752s] [35m[1mConsolidate compiler generated dependencies of target motor_driver_lib[0m
+[3.818s] [ 25%] Built target motor_driver_lib
+[3.870s] [35m[1mConsolidate compiler generated dependencies of target motortest[0m
+[3.875s] [35m[1mConsolidate compiler generated dependencies of target MotorWrapper[0m
+[3.921s] [ 37%] [32mBuilding CXX object CMakeFiles/ros2_motor_driver.dir/src/differential_controller.cpp.o[0m
+[3.943s] [ 62%] Built target motortest
+[4.056s] [ 87%] Built target MotorWrapper
+[35.301s] [100%] [32m[1mLinking CXX shared library libros2_motor_driver.so[0m
+[36.837s] [100%] Built target ros2_motor_driver
+[36.880s] Invoked command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver -- -j4 -l4
+[36.889s] Invoking command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver
+[36.917s] -- Install configuration: ""
+[36.919s] -- Execute custom install script
+[36.920s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver//plugins.xml
+[36.921s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/environment/library_path.sh
+[36.922s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/environment/library_path.dsv
+[36.924s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib/libmotor_driver_lib.so
+[36.925s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib/ros2_motor_driver/MotorWrapper
+[36.926s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib/ros2_motor_driver/motortest
+[36.927s] -- Symlinking: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib/libros2_motor_driver.so
+[36.961s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/include/ros2_motor_driver/differential_controller.hpp
+[36.961s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp
+[36.963s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/launch/motor_driver.launch.py
+[36.964s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ament_index/resource_index/package_run_dependencies/ros2_motor_driver
+[36.966s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ament_index/resource_index/parent_prefix_path/ros2_motor_driver
+[36.967s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/environment/ament_prefix_path.sh
+[36.968s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/environment/ament_prefix_path.dsv
+[36.969s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/environment/path.sh
+[36.970s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/environment/path.dsv
+[36.971s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/local_setup.bash
+[36.972s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/local_setup.sh
+[36.973s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/local_setup.zsh
+[36.974s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/local_setup.dsv
+[36.975s] -- Symlinking: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.dsv
+[37.009s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ament_index/resource_index/packages/ros2_motor_driver
+[37.010s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/ros2_motor_driver
+[37.011s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[37.012s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/cmake/ros2_motor_driverConfig.cmake
+[37.013s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/cmake/ros2_motor_driverConfig-version.cmake
+[37.014s] -- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.xml
+[37.022s] Invoked command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver

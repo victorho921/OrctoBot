@@ -1,0 +1,20 @@
+[0.082s] Invoking command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver -- -j4 -l4
+[0.265s] [35m[1mConsolidate compiler generated dependencies of target motor_driver_lib[0m
+[0.335s] [ 12%] [32mBuilding CXX object CMakeFiles/motor_driver_lib.dir/src/motordriver.cpp.o[0m
+[2.232s] [01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/motordriver.cpp:14:1:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kmotor_driver::MotorHardware::MotorHardware(int, int, int, int)[m[K’
+[2.232s]    14 | [01;31m[KMotorHardware[m[K::MotorHardware(int pwm_pin, int for_dir_pin, int bck_dir_pin, int stby_pin)
+[2.233s]       | [01;31m[K^~~~~~~~~~~~~[m[K
+[2.233s] In file included from [01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/motordriver.cpp:1[m[K:
+[2.234s] [01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:13:7:[m[K [01;36m[Knote: [m[Kcandidates are: ‘[01m[Kconstexpr motor_driver::MotorHardware::MotorHardware(const motor_driver::MotorHardware&)[m[K’
+[2.234s]    13 | class [01;36m[KMotorHardware[m[K {
+[2.235s]       |       [01;36m[K^~~~~~~~~~~~~[m[K
+[2.235s] [01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:16:5:[m[K [01;36m[Knote: [m[K                ‘[01m[Kmotor_driver::MotorHardware::MotorHardware(int, int, int)[m[K’
+[2.236s]    16 |     [01;36m[KMotorHardware[m[K(int pwm_pin, int for_dir_pin, int bck_dir_pin);
+[2.236s]       |     [01;36m[K^~~~~~~~~~~~~[m[K
+[2.237s] [01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:13:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass motor_driver::MotorHardware[m[K’ defined here
+[2.237s]    13 | class [01;36m[KMotorHardware[m[K {
+[2.238s]       |       [01;36m[K^~~~~~~~~~~~~[m[K
+[2.484s] gmake[2]: *** [CMakeFiles/motor_driver_lib.dir/build.make:76: CMakeFiles/motor_driver_lib.dir/src/motordriver.cpp.o] Error 1
+[2.484s] gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/motor_driver_lib.dir/all] Error 2
+[2.485s] gmake: *** [Makefile:146: all] Error 2
+[2.491s] Invoked command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver -- -j4 -l4

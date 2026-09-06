@@ -1,0 +1,17 @@
+[ 50%] Built target motor_driver_lib
+[35m[1mConsolidate compiler generated dependencies of target ros2_motor_driver[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/ros2_motor_driver.dir/src/differential_controller.cpp.o[0m
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type differential_controller::DifferentialController::read(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:226:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kline[m[K’ was not declared in this scope; did you mean ‘[01m[Klink[m[K’?
+  226 |     size_t l_pos = [01;31m[Kline[m[K.find("L_RPM:");
+      |                    [01;31m[K^~~~[m[K
+      |                    [32m[Klink[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:239:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_vel_states_[m[K’ was not declared in this scope
+  239 |       [01;31m[Kjoint_vel_states_[m[K[0] = left_rpm * 0.104719755;
+      |       [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:153:59:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kperiod[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  153 |   const rclcpp::Time & /*time*/, [01;35m[Kconst rclcpp::Duration & period[m[K)
+      |                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ros2_motor_driver.dir/build.make:76: CMakeFiles/ros2_motor_driver.dir/src/differential_controller.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ros2_motor_driver.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

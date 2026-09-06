@@ -1,0 +1,276 @@
+[0.000000] (-) TimerEvent: {}
+[0.001786] (mpu6050driver) JobQueued: {'identifier': 'mpu6050driver', 'dependencies': OrderedDict()}
+[0.002344] (ros2_motor_driver) JobQueued: {'identifier': 'ros2_motor_driver', 'dependencies': OrderedDict()}
+[0.002878] (robot_bringup) JobQueued: {'identifier': 'robot_bringup', 'dependencies': OrderedDict([('ros2_motor_driver', '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver')])}
+[0.003112] (ros2_motor_driver) JobStarted: {'identifier': 'ros2_motor_driver'}
+[0.034504] (mpu6050driver) JobStarted: {'identifier': 'mpu6050driver'}
+[0.061637] (ros2_motor_driver) JobProgress: {'identifier': 'ros2_motor_driver', 'progress': 'cmake'}
+[0.064666] (ros2_motor_driver) JobProgress: {'identifier': 'ros2_motor_driver', 'progress': 'build'}
+[0.068716] (ros2_motor_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver', '--', '-j4', '-l4'], 'cwd': '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_HK:en'), ('USER', 'victor'), ('SSH_CLIENT', '192.168.50.65 63395 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/victor'), ('TERM_PROGRAM_VERSION', '1.128.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-aa07c51c-8cd5-4472-84a8-2b7ea25f349c.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'victor'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/victor/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/victor/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cc60029b71.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '4ae78a70affae1aa8408e83b45506e35'), ('SSH_CONNECTION', '192.168.50.65 63395 192.168.50.175 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble')]), 'shell': False}
+[0.089868] (mpu6050driver) JobProgress: {'identifier': 'mpu6050driver', 'progress': 'cmake'}
+[0.093149] (mpu6050driver) JobProgress: {'identifier': 'mpu6050driver', 'progress': 'build'}
+[0.095010] (mpu6050driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/victor/Desktop/Ros2_ws/build/mpu6050driver', '--', '-j4', '-l4'], 'cwd': '/home/victor/Desktop/Ros2_ws/build/mpu6050driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_HK:en'), ('USER', 'victor'), ('SSH_CLIENT', '192.168.50.65 63395 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/victor'), ('TERM_PROGRAM_VERSION', '1.128.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-aa07c51c-8cd5-4472-84a8-2b7ea25f349c.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'victor'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/victor/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/victor/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cc60029b71.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/victor/Desktop/Ros2_ws/build/mpu6050driver'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '4ae78a70affae1aa8408e83b45506e35'), ('SSH_CONNECTION', '192.168.50.65 63395 192.168.50.175 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble')]), 'shell': False}
+[0.106586] (-) TimerEvent: {}
+[0.208150] (-) TimerEvent: {}
+[0.309728] (-) TimerEvent: {}
+[0.317165] (ros2_motor_driver) StdoutLine: {'line': b'[ 50%] Built target motor_driver_lib\n'}
+[0.344472] (mpu6050driver) StdoutLine: {'line': b'[100%] Built target mpu6050driver\n'}
+[0.385496] (ros2_motor_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_motor_driver\x1b[0m\n'}
+[0.388507] (mpu6050driver) CommandEnded: {'returncode': 0}
+[0.390996] (mpu6050driver) JobProgress: {'identifier': 'mpu6050driver', 'progress': 'install'}
+[0.409934] (-) TimerEvent: {}
+[0.432479] (mpu6050driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/victor/Desktop/Ros2_ws/build/mpu6050driver'], 'cwd': '/home/victor/Desktop/Ros2_ws/build/mpu6050driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_HK:en'), ('USER', 'victor'), ('SSH_CLIENT', '192.168.50.65 63395 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/victor'), ('TERM_PROGRAM_VERSION', '1.128.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-aa07c51c-8cd5-4472-84a8-2b7ea25f349c.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'victor'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/victor/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/victor/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/victor/.vscode-server/cli/servers/Stable-fc3def6774c76082adf699d366f31a557ce5573f/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cc60029b71.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/victor/Desktop/Ros2_ws/build/mpu6050driver'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '4ae78a70affae1aa8408e83b45506e35'), ('SSH_CONNECTION', '192.168.50.65 63395 192.168.50.175 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble')]), 'shell': False}
+[0.460004] (mpu6050driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.464529] (mpu6050driver) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.472114] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/lib/mpu6050driver/mpu6050driver\n'}
+[0.475003] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver//launch/mpu6050driver_launch.py\n'}
+[0.477893] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver//params/mpu6050.yaml\n'}
+[0.480397] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/ament_index/resource_index/package_run_dependencies/mpu6050driver\n'}
+[0.482745] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/ament_index/resource_index/parent_prefix_path/mpu6050driver\n'}
+[0.484666] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/environment/ament_prefix_path.sh\n'}
+[0.486148] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/environment/ament_prefix_path.dsv\n'}
+[0.487576] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/environment/path.sh\n'}
+[0.488990] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/environment/path.dsv\n'}
+[0.490055] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/local_setup.bash\n'}
+[0.491291] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/local_setup.sh\n'}
+[0.494950] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/local_setup.zsh\n'}
+[0.496049] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/local_setup.dsv\n'}
+[0.496784] (mpu6050driver) StdoutLine: {'line': b'-- Symlinking: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/package.dsv\n'}
+[0.510122] (-) TimerEvent: {}
+[0.530059] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/ament_index/resource_index/packages/mpu6050driver\n'}
+[0.531772] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/cmake/mpu6050driverConfig.cmake\n'}
+[0.532641] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/cmake/mpu6050driverConfig-version.cmake\n'}
+[0.533966] (mpu6050driver) StdoutLine: {'line': b'-- Up-to-date symlink: /home/victor/Desktop/Ros2_ws/install/mpu6050driver/share/mpu6050driver/package.xml\n'}
+[0.543039] (mpu6050driver) CommandEnded: {'returncode': 0}
+[0.573382] (ros2_motor_driver) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/ros2_motor_driver.dir/src/differential_controller.cpp.o\x1b[0m\n'}
+[0.610435] (-) TimerEvent: {}
+[0.642134] (mpu6050driver) JobEnded: {'identifier': 'mpu6050driver', 'rc': 0}
+[0.710652] (-) TimerEvent: {}
+[0.811377] (-) TimerEvent: {}
+[0.912071] (-) TimerEvent: {}
+[1.012755] (-) TimerEvent: {}
+[1.113478] (-) TimerEvent: {}
+[1.214171] (-) TimerEvent: {}
+[1.314878] (-) TimerEvent: {}
+[1.415593] (-) TimerEvent: {}
+[1.516323] (-) TimerEvent: {}
+[1.617015] (-) TimerEvent: {}
+[1.717709] (-) TimerEvent: {}
+[1.818399] (-) TimerEvent: {}
+[1.919119] (-) TimerEvent: {}
+[2.019809] (-) TimerEvent: {}
+[2.120489] (-) TimerEvent: {}
+[2.221260] (-) TimerEvent: {}
+[2.321974] (-) TimerEvent: {}
+[2.422678] (-) TimerEvent: {}
+[2.523430] (-) TimerEvent: {}
+[2.624120] (-) TimerEvent: {}
+[2.724876] (-) TimerEvent: {}
+[2.825666] (-) TimerEvent: {}
+[2.926362] (-) TimerEvent: {}
+[3.027083] (-) TimerEvent: {}
+[3.127842] (-) TimerEvent: {}
+[3.228629] (-) TimerEvent: {}
+[3.329593] (-) TimerEvent: {}
+[3.430272] (-) TimerEvent: {}
+[3.531012] (-) TimerEvent: {}
+[3.631809] (-) TimerEvent: {}
+[3.732625] (-) TimerEvent: {}
+[3.833412] (-) TimerEvent: {}
+[3.934104] (-) TimerEvent: {}
+[4.034821] (-) TimerEvent: {}
+[4.135551] (-) TimerEvent: {}
+[4.236277] (-) TimerEvent: {}
+[4.336976] (-) TimerEvent: {}
+[4.437766] (-) TimerEvent: {}
+[4.538725] (-) TimerEvent: {}
+[4.639418] (-) TimerEvent: {}
+[4.740280] (-) TimerEvent: {}
+[4.841121] (-) TimerEvent: {}
+[4.941833] (-) TimerEvent: {}
+[5.042529] (-) TimerEvent: {}
+[5.143430] (-) TimerEvent: {}
+[5.244125] (-) TimerEvent: {}
+[5.344798] (-) TimerEvent: {}
+[5.445469] (-) TimerEvent: {}
+[5.546189] (-) TimerEvent: {}
+[5.646864] (-) TimerEvent: {}
+[5.747793] (-) TimerEvent: {}
+[5.848656] (-) TimerEvent: {}
+[5.949642] (-) TimerEvent: {}
+[6.050368] (-) TimerEvent: {}
+[6.151212] (-) TimerEvent: {}
+[6.252090] (-) TimerEvent: {}
+[6.352964] (-) TimerEvent: {}
+[6.453829] (-) TimerEvent: {}
+[6.554613] (-) TimerEvent: {}
+[6.655413] (-) TimerEvent: {}
+[6.756198] (-) TimerEvent: {}
+[6.857041] (-) TimerEvent: {}
+[6.957778] (-) TimerEvent: {}
+[7.058564] (-) TimerEvent: {}
+[7.159399] (-) TimerEvent: {}
+[7.260149] (-) TimerEvent: {}
+[7.360936] (-) TimerEvent: {}
+[7.461717] (-) TimerEvent: {}
+[7.562485] (-) TimerEvent: {}
+[7.663366] (-) TimerEvent: {}
+[7.764240] (-) TimerEvent: {}
+[7.865066] (-) TimerEvent: {}
+[7.965867] (-) TimerEvent: {}
+[8.066655] (-) TimerEvent: {}
+[8.167469] (-) TimerEvent: {}
+[8.268241] (-) TimerEvent: {}
+[8.369040] (-) TimerEvent: {}
+[8.469917] (-) TimerEvent: {}
+[8.570749] (-) TimerEvent: {}
+[8.671508] (-) TimerEvent: {}
+[8.772351] (-) TimerEvent: {}
+[8.873300] (-) TimerEvent: {}
+[8.974095] (-) TimerEvent: {}
+[9.074897] (-) TimerEvent: {}
+[9.175683] (-) TimerEvent: {}
+[9.276619] (-) TimerEvent: {}
+[9.377430] (-) TimerEvent: {}
+[9.478222] (-) TimerEvent: {}
+[9.579106] (-) TimerEvent: {}
+[9.679899] (-) TimerEvent: {}
+[9.780704] (-) TimerEvent: {}
+[9.881569] (-) TimerEvent: {}
+[9.982366] (-) TimerEvent: {}
+[10.083256] (-) TimerEvent: {}
+[10.184098] (-) TimerEvent: {}
+[10.284864] (-) TimerEvent: {}
+[10.385686] (-) TimerEvent: {}
+[10.486541] (-) TimerEvent: {}
+[10.587363] (-) TimerEvent: {}
+[10.688139] (-) TimerEvent: {}
+[10.788903] (-) TimerEvent: {}
+[10.889702] (-) TimerEvent: {}
+[10.990480] (-) TimerEvent: {}
+[11.091276] (-) TimerEvent: {}
+[11.192044] (-) TimerEvent: {}
+[11.292928] (-) TimerEvent: {}
+[11.393783] (-) TimerEvent: {}
+[11.494753] (-) TimerEvent: {}
+[11.595522] (-) TimerEvent: {}
+[11.696304] (-) TimerEvent: {}
+[11.797090] (-) TimerEvent: {}
+[11.897874] (-) TimerEvent: {}
+[11.998660] (-) TimerEvent: {}
+[12.099481] (-) TimerEvent: {}
+[12.200253] (-) TimerEvent: {}
+[12.301055] (-) TimerEvent: {}
+[12.401891] (-) TimerEvent: {}
+[12.502831] (-) TimerEvent: {}
+[12.603648] (-) TimerEvent: {}
+[12.704517] (-) TimerEvent: {}
+[12.805529] (-) TimerEvent: {}
+[12.906329] (-) TimerEvent: {}
+[13.007170] (-) TimerEvent: {}
+[13.107980] (-) TimerEvent: {}
+[13.208801] (-) TimerEvent: {}
+[13.309626] (-) TimerEvent: {}
+[13.410409] (-) TimerEvent: {}
+[13.511256] (-) TimerEvent: {}
+[13.612044] (-) TimerEvent: {}
+[13.712861] (-) TimerEvent: {}
+[13.813676] (-) TimerEvent: {}
+[13.914557] (-) TimerEvent: {}
+[14.015379] (-) TimerEvent: {}
+[14.116155] (-) TimerEvent: {}
+[14.216979] (-) TimerEvent: {}
+[14.317741] (-) TimerEvent: {}
+[14.418562] (-) TimerEvent: {}
+[14.519411] (-) TimerEvent: {}
+[14.620189] (-) TimerEvent: {}
+[14.720979] (-) TimerEvent: {}
+[14.821807] (-) TimerEvent: {}
+[14.922582] (-) TimerEvent: {}
+[15.023441] (-) TimerEvent: {}
+[15.124223] (-) TimerEvent: {}
+[15.225047] (-) TimerEvent: {}
+[15.325890] (-) TimerEvent: {}
+[15.426680] (-) TimerEvent: {}
+[15.527501] (-) TimerEvent: {}
+[15.628337] (-) TimerEvent: {}
+[15.729178] (-) TimerEvent: {}
+[15.829984] (-) TimerEvent: {}
+[15.930822] (-) TimerEvent: {}
+[16.031613] (-) TimerEvent: {}
+[16.132435] (-) TimerEvent: {}
+[16.233240] (-) TimerEvent: {}
+[16.334031] (-) TimerEvent: {}
+[16.434940] (-) TimerEvent: {}
+[16.535734] (-) TimerEvent: {}
+[16.636533] (-) TimerEvent: {}
+[16.737352] (-) TimerEvent: {}
+[16.838131] (-) TimerEvent: {}
+[16.938956] (-) TimerEvent: {}
+[17.039737] (-) TimerEvent: {}
+[17.140539] (-) TimerEvent: {}
+[17.241370] (-) TimerEvent: {}
+[17.342218] (-) TimerEvent: {}
+[17.443096] (-) TimerEvent: {}
+[17.544008] (-) TimerEvent: {}
+[17.644948] (-) TimerEvent: {}
+[17.745951] (-) TimerEvent: {}
+[17.846779] (-) TimerEvent: {}
+[17.947564] (-) TimerEvent: {}
+[18.048367] (-) TimerEvent: {}
+[18.149189] (-) TimerEvent: {}
+[18.249964] (-) TimerEvent: {}
+[18.342011] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::return_type differential_controller::DifferentialController::read(const rclcpp::Time&, const rclcpp::Duration&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[18.343065] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:197:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Khw_positions_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[18.343712] (ros2_motor_driver) StderrLine: {'line': b'  197 |   for (size_t i = 0; i < \x1b[01;31m\x1b[Khw_positions_\x1b[m\x1b[K.size(); ++i) {\n'}
+[18.344350] (ros2_motor_driver) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.350152] (-) TimerEvent: {}
+[18.384639] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:199:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Khw_commands_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[18.385438] (ros2_motor_driver) StderrLine: {'line': b'  199 |     hw_positions_[i] += \x1b[01;31m\x1b[Khw_commands_\x1b[m\x1b[K[i] * 0.033; // 0.033s roughly matches your 30Hz loop\n'}
+[18.386037] (ros2_motor_driver) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.434112] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:200:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Khw_velocities_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[18.434682] (ros2_motor_driver) StderrLine: {'line': b'  200 |     \x1b[01;31m\x1b[Khw_velocities_\x1b[m\x1b[K[i] = hw_commands_[i];\n'}
+[18.435076] (ros2_motor_driver) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.437460] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:136:59:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kperiod\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[18.438195] (ros2_motor_driver) StderrLine: {'line': b'  136 |   const rclcpp::Time & /*time*/, \x1b[01;35m\x1b[Kconst rclcpp::Duration & period\x1b[m\x1b[K)\n'}
+[18.438737] (ros2_motor_driver) StderrLine: {'line': b'      |                                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[18.450332] (-) TimerEvent: {}
+[18.551175] (-) TimerEvent: {}
+[18.651976] (-) TimerEvent: {}
+[18.752786] (-) TimerEvent: {}
+[18.853695] (-) TimerEvent: {}
+[18.954483] (-) TimerEvent: {}
+[19.055314] (-) TimerEvent: {}
+[19.156075] (-) TimerEvent: {}
+[19.256883] (-) TimerEvent: {}
+[19.357707] (-) TimerEvent: {}
+[19.458575] (-) TimerEvent: {}
+[19.559403] (-) TimerEvent: {}
+[19.660177] (-) TimerEvent: {}
+[19.760951] (-) TimerEvent: {}
+[19.861747] (-) TimerEvent: {}
+[19.962535] (-) TimerEvent: {}
+[20.063380] (-) TimerEvent: {}
+[20.164223] (-) TimerEvent: {}
+[20.265022] (-) TimerEvent: {}
+[20.365807] (-) TimerEvent: {}
+[20.466608] (-) TimerEvent: {}
+[20.567420] (-) TimerEvent: {}
+[20.668199] (-) TimerEvent: {}
+[20.769006] (-) TimerEvent: {}
+[20.869801] (-) TimerEvent: {}
+[20.970595] (-) TimerEvent: {}
+[21.071425] (-) TimerEvent: {}
+[21.172307] (-) TimerEvent: {}
+[21.273352] (-) TimerEvent: {}
+[21.374134] (-) TimerEvent: {}
+[21.475082] (-) TimerEvent: {}
+[21.575957] (-) TimerEvent: {}
+[21.631943] (ros2_motor_driver) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ros2_motor_driver.dir/build.make:76: CMakeFiles/ros2_motor_driver.dir/src/differential_controller.cpp.o] Error 1\n'}
+[21.632804] (ros2_motor_driver) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ros2_motor_driver.dir/all] Error 2\n'}
+[21.633435] (ros2_motor_driver) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[21.639325] (ros2_motor_driver) CommandEnded: {'returncode': 2}
+[21.676104] (-) TimerEvent: {}
+[21.687899] (ros2_motor_driver) JobEnded: {'identifier': 'ros2_motor_driver', 'rc': 2}
+[21.701889] (robot_bringup) JobSkipped: {'identifier': 'robot_bringup'}
+[21.702264] (-) EventReactorShutdown: {}

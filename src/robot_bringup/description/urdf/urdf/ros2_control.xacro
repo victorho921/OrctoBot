@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="robot">
+
+    <xacro:arg name="hardware_config_file" default="$(find robot_bringup)/config/hardware_config.yaml" />
+    <xacro:property name="hw_config" value="${xacro.load_yaml('$(arg hardware_config_file)')}" />
+    <xacro:property name="motor_pins" value="${hw_config['motor_pins']}" />
+    <xacro:property name="left_motor" value="${motor_pins['left']}" />
+    <xacro:property name="right_motor" value="${motor_pins['right']}" />
+    
+    <xacro:arg name="use_sim_time" default="true" />
+    
+    <ros2_control name="RobotSystem" type="system">
+
+    
+        <!-- <hardware>
+            <plugin>ros2_motor_driver/DifferentialController</plugin>
+            <param name="stby_pin">${hw_config['motor_pins']['stby_pin']}</param>
+      
+            <param name="left_pwm_pin">${hw_config['motor_pins']['left']['pwm']}</param>
+            <param name="left_for_dir_pin">${hw_config['motor_pins']['left']['forward']}</param>
+            <param name="left_bck_dir_pin">${hw_config['motor_pins']['left']['backward']}</param>
+
+            <param name="right_pwm_pin">${hw_config['motor_pins']['right']['pwm']}</param>
+            <param name="right_for_dir_pin">${hw_config['motor_pins']['right']['forward']}</param>
+            <param name="right_bck_dir_pin">${hw_config['motor_pins']['right']['backward']}</param>
+        </hardware> -->
+
+        <hardware>
+            <plugin>ros2_motor_driver/DifferentialController</plugin>
+            
+            <param name="stby_pin">${motor_pins['stby_pin']}</param>
+            
+            <param name="left_pwm_pin">${left_motor['pwm']}</param>
+            <param name="left_for_dir_pin">${left_motor['forward']}</param>
+            <param name="left_bck_dir_pin">${left_motor['backward']}</param>
+
+            <param name="right_pwm_pin">${right_motor['pwm']}</param>
+            <param name="right_for_dir_pin">${right_motor['forward']}</param>
+            <param name="right_bck_dir_pin">${right_motor['backward']}</param>
+        </hardware>
+
+        <joint name="left_wheel_joint">
+            <command_interface name="velocity">
+                <param name="min">-10</param>
+                <param name="max">10</param>
+            </command_interface>
+            <state_interface name="position"/>
+            <state_interface name="velocity"/>
+        </joint>
+        <joint name="right_wheel_joint">
+            <command_interface name="velocity">
+                <param name="min">-10</param>
+                <param name="max">10</param>
+            </command_interface>
+            <state_interface name="position"/>
+            <state_interface name="velocity"/>
+        </joint>
+    </ros2_control>
+
+    <!-- <xacro:if value="$(arg sim_mode)">
+        <ros2_control name="GazeboSystem" type="system">
+            <hardware>
+                <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+            </hardware>
+            <joint name="left_wheel_joint">
+                <command_interface name="velocity">
+                    <param name="min">-10</param>
+                    <param name="max">10</param>
+                </command_interface>
+                <state_interface name="velocity"/>
+                <state_interface name="position"/>
+            </joint>
+            <joint name="right_wheel_joint">
+                <command_interface name="velocity">
+                    <param name="min">-10</param>
+                    <param name="max">10</param>
+                </command_interface>
+                <state_interface name="velocity"/>
+                <state_interface name="position"/>
+            </joint>
+        </ros2_control>
+    </xacro:if> -->
+
+    <!-- <gazebo>
+        <plugin name="gz_ros2_control::GazeboSimROS2ControlPlugin" filename="gz_ros2_control-system">
+        <plugin filename="libgazebo_ros2_control.so" name="gazebo_ros2_control">
+            <parameters>$(find robot_bringup)/config/controller.yaml</parameters>
+            <parameters>$(find robot_slam_core)/config/gaz_ros2_ctl_use_sim.yaml</parameters>
+            <remapping>__log_level:=debug</remapping>
+        </plugin>
+    </gazebo> -->
+
+</robot>

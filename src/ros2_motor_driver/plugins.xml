@@ -1,0 +1,9 @@
+<library path="ros2_motor_driver">
+  <class name="ros2_motor_driver/DifferentialController" 
+         type="differential_controller::DifferentialController" 
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      A custom ros2_control hardware interface for an Arduino-based differential drive robot.
+    </description>
+  </class>
+</library>

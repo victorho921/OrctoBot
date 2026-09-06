@@ -1,0 +1,16 @@
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type differential_controller::DifferentialController::read(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:197:26:[m[K [01;31m[Kerror: [m[K‘[01m[Khw_positions_[m[K’ was not declared in this scope
+  197 |   for (size_t i = 0; i < [01;31m[Khw_positions_[m[K.size(); ++i) {
+      |                          [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:199:25:[m[K [01;31m[Kerror: [m[K‘[01m[Khw_commands_[m[K’ was not declared in this scope
+  199 |     hw_positions_[i] += [01;31m[Khw_commands_[m[K[i] * 0.033; // 0.033s roughly matches your 30Hz loop
+      |                         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:200:5:[m[K [01;31m[Kerror: [m[K‘[01m[Khw_velocities_[m[K’ was not declared in this scope
+  200 |     [01;31m[Khw_velocities_[m[K[i] = hw_commands_[i];
+      |     [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:136:59:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kperiod[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  136 |   const rclcpp::Time & /*time*/, [01;35m[Kconst rclcpp::Duration & period[m[K)
+      |                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ros2_motor_driver.dir/build.make:76: CMakeFiles/ros2_motor_driver.dir/src/differential_controller.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ros2_motor_driver.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

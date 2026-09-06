@@ -1,0 +1,28 @@
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/test/motortest.cpp:[m[K In function ‘[01m[Kint main()[m[K’:
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/test/motortest.cpp:7:54:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmotor_driver::MotorHardware::MotorHardware(int, int, int, int)[m[K’
+    7 |     motor_driver::MotorHardware motor1(12, 23, 24, 22[01;31m[K)[m[K;
+      |                                                      [01;31m[K^[m[K
+In file included from [01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/test/motortest.cpp:1[m[K:
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:16:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kmotor_driver::MotorHardware::MotorHardware(int, int, int)[m[K’
+   16 |     [01;36m[KMotorHardware[m[K(int pwm_pin, int for_dir_pin, int bck_dir_pin);
+      |     [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:16:5:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 4 provided
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:13:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr motor_driver::MotorHardware::MotorHardware(const motor_driver::MotorHardware&)[m[K’
+   13 | class [01;36m[KMotorHardware[m[K {
+      |       [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:13:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 4 provided
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/test/motortest.cpp:8:51:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmotor_driver::MotorHardware::MotorHardware(int, int, int, int)[m[K’
+    8 |     motor_driver::MotorHardware motor2(1, 7, 8, 22[01;31m[K)[m[K;
+      |                                                   [01;31m[K^[m[K
+In file included from [01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/test/motortest.cpp:1[m[K:
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:16:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kmotor_driver::MotorHardware::MotorHardware(int, int, int)[m[K’
+   16 |     [01;36m[KMotorHardware[m[K(int pwm_pin, int for_dir_pin, int bck_dir_pin);
+      |     [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:16:5:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 4 provided
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:13:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconstexpr motor_driver::MotorHardware::MotorHardware(const motor_driver::MotorHardware&)[m[K’
+   13 | class [01;36m[KMotorHardware[m[K {
+      |       [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/include/ros2_motor_driver/motordriver.hpp:13:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 4 provided
+gmake[2]: *** [CMakeFiles/motortest.dir/build.make:76: CMakeFiles/motortest.dir/test/motortest.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/motortest.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

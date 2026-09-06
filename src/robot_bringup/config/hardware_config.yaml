@@ -1,0 +1,10 @@
+motor_pins:
+  stby_pin: 22
+  left:
+    pwm: 12
+    forward: 23
+    backward: 24
+  right:
+    pwm: 1
+    forward: 17
+    backward: 27

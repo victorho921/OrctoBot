@@ -1,0 +1,53 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 30  # Hz
+
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+diff_drive_controller:
+  ros__parameters:
+    # left_wheel_names: ["left_wheel_joint"]
+    # right_wheel_names: ["right_wheel_joint"]
+    
+    left_wheel_names: ["right_wheel_joint"]
+    right_wheel_names: ["left_wheel_joint"]
+
+    # Robot Physical Parameters (Update these with your physical specs!)
+    wheel_separation: 0.297  # Distance between wheels in meters
+    wheel_radius: 0.0335    # Wheel radius in meters
+
+    # Odometry Settings
+    enable_odom_tf: true    # false for ekf 
+    odom_frame_id: odom
+    base_frame_id: base_link
+
+    # Command interface requirements
+    command_interfaces:
+      - velocity
+    state_interfaces:
+      - position
+      - velocity
+
+
+    # Velocity and Acceleration Limits (Speed Lists)
+    linear:
+      x:
+        has_velocity_limits: true
+        max_velocity: 0.3        # Maximum speed forward/backward (m/s)
+        min_velocity: -0.3       # Maximum speed in reverse (m/s)
+        has_acceleration_limits: true
+        max_acceleration: 1.0    # m/s^2
+        min_acceleration: -1.0   # m/s^2
+
+    angular:
+      z:
+        has_velocity_limits: true
+        max_velocity: 2.0        # Maximum rotation speed (rad/s)
+        min_velocity: -2.0       # Minimum rotation speed (rad/s)
+        has_acceleration_limits: true
+        max_acceleration: 4.0    # rad/s^2
+        min_acceleration: -4.0   # rad/s^2

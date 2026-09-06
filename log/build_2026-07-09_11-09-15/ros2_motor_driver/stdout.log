@@ -1,0 +1,10 @@
+[35m[1mConsolidate compiler generated dependencies of target motor_driver_lib[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/motor_driver_lib.dir/src/motordriver.cpp.o[0m
+[ 25%] [32m[1mLinking CXX shared library libmotor_driver_lib.so[0m
+[ 25%] Built target motor_driver_lib
+[35m[1mConsolidate compiler generated dependencies of target ros2_motor_driver[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/motortest.dir/test/motortest.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/MotorWrapper.dir/test/MotorWrapper.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/ros2_motor_driver.dir/src/differential_controller.cpp.o[0m
+[ 75%] [32m[1mLinking CXX shared library libros2_motor_driver.so[0m
+[ 75%] Built target ros2_motor_driver

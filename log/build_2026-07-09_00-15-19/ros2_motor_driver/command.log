@@ -1,0 +1,6 @@
+Invoking command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/victor/Desktop/Ros2_ws/src/ros2_motor_driver -DCMAKE_INSTALL_PREFIX=/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver
+Invoked command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/victor/Desktop/Ros2_ws/src/ros2_motor_driver -DCMAKE_INSTALL_PREFIX=/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver
+Invoking command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver -- -j4 -l4
+Invoked command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver -- -j4 -l4
+Invoking command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver
+Invoked command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver

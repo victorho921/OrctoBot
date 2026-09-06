@@ -1,0 +1,191 @@
+[1.754s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'ros2_motor_driver']
+[1.755s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['ros2_motor_driver'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffb66ce4d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb6863700>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb6863700>>, mixin_verb=('build',))
+[6.433s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[6.434s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[6.434s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[6.435s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[6.435s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[6.435s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[6.436s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/victor/Desktop/Ros2_ws'
+[6.437s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[6.437s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[6.438s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[6.438s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[6.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[6.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[6.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[6.439s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[6.440s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[6.548s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[6.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[6.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[6.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[6.549s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[6.550s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extensions ['ignore', 'ignore_ament_install']
+[6.550s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extension 'ignore'
+[6.550s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extension 'ignore_ament_install'
+[6.551s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extensions ['colcon_pkg']
+[6.551s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extension 'colcon_pkg'
+[6.551s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extensions ['colcon_meta']
+[6.551s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extension 'colcon_meta'
+[6.551s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extensions ['ros']
+[6.551s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extension 'ros'
+[6.552s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extensions ['cmake', 'python']
+[6.552s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extension 'cmake'
+[6.552s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extension 'python'
+[6.553s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extensions ['python_setup_py']
+[6.553s] Level 1:colcon.colcon_core.package_identification:_identify(bin) by extension 'python_setup_py'
+[6.553s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[6.553s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[6.554s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[6.554s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[6.555s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[6.555s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[6.556s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[6.556s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[6.556s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[6.557s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[6.557s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[6.557s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[6.558s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[6.558s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[6.558s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[6.558s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[6.558s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[6.558s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[6.559s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[6.559s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[6.559s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[6.559s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[6.560s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[6.560s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[6.560s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore'
+[6.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore_ament_install'
+[6.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_pkg']
+[6.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_pkg'
+[6.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_meta']
+[6.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_meta'
+[6.562s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ros']
+[6.562s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ros'
+[6.587s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_bringup' with type 'ros.ament_cmake' and name 'robot_bringup'
+[6.588s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_motor_driver) by extensions ['ignore', 'ignore_ament_install']
+[6.589s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_motor_driver) by extension 'ignore'
+[6.589s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_motor_driver) by extension 'ignore_ament_install'
+[6.589s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_motor_driver) by extensions ['colcon_pkg']
+[6.590s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_motor_driver) by extension 'colcon_pkg'
+[6.590s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_motor_driver) by extensions ['colcon_meta']
+[6.590s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_motor_driver) by extension 'colcon_meta'
+[6.590s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_motor_driver) by extensions ['ros']
+[6.591s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_motor_driver) by extension 'ros'
+[6.595s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_motor_driver' with type 'ros.ament_cmake' and name 'ros2_motor_driver'
+[6.596s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_mpu6050_driver) by extensions ['ignore', 'ignore_ament_install']
+[6.596s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_mpu6050_driver) by extension 'ignore'
+[6.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_mpu6050_driver) by extension 'ignore_ament_install'
+[6.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_mpu6050_driver) by extensions ['colcon_pkg']
+[6.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_mpu6050_driver) by extension 'colcon_pkg'
+[6.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_mpu6050_driver) by extensions ['colcon_meta']
+[6.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_mpu6050_driver) by extension 'colcon_meta'
+[6.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_mpu6050_driver) by extensions ['ros']
+[6.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_mpu6050_driver) by extension 'ros'
+[6.604s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_mpu6050_driver' with type 'ros.ament_cmake' and name 'mpu6050driver'
+[6.604s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[6.604s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[6.604s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[6.604s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[6.605s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[6.952s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'mpu6050driver' in 'src/ros2_mpu6050_driver'
+[6.953s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_bringup' in 'src/robot_bringup'
+[6.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[6.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[7.028s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/victor/Desktop/Ros2_ws/install
+[7.045s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 363 installed packages in /opt/ros/humble
+[7.053s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[7.307s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'ros2_motor_driver' is in: /home/victor/Desktop/Ros2_ws/install/ros2_motor_driver
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding ros2_motor_driver
+
+This may be promoted to an error in a future release of colcon-override-check.
+[7.311s] Level 5:colcon.colcon_core.verb:set package 'ros2_motor_driver' build argument 'cmake_args' from command line to 'None'
+[7.311s] Level 5:colcon.colcon_core.verb:set package 'ros2_motor_driver' build argument 'cmake_target' from command line to 'None'
+[7.312s] Level 5:colcon.colcon_core.verb:set package 'ros2_motor_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[7.312s] Level 5:colcon.colcon_core.verb:set package 'ros2_motor_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[7.312s] Level 5:colcon.colcon_core.verb:set package 'ros2_motor_driver' build argument 'cmake_clean_first' from command line to 'False'
+[7.312s] Level 5:colcon.colcon_core.verb:set package 'ros2_motor_driver' build argument 'cmake_force_configure' from command line to 'False'
+[7.312s] Level 5:colcon.colcon_core.verb:set package 'ros2_motor_driver' build argument 'ament_cmake_args' from command line to 'None'
+[7.312s] Level 5:colcon.colcon_core.verb:set package 'ros2_motor_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[7.312s] Level 5:colcon.colcon_core.verb:set package 'ros2_motor_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[7.312s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_motor_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver', 'merge_install': False, 'path': '/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver', 'symlink_install': False, 'test_result_base': None}
+[7.313s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[7.317s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[7.318s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver' with build type 'ament_cmake'
+[7.319s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver'
+[7.464s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[7.466s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.467s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.589s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver -- -j4 -l4
+[82.507s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver -- -j4 -l4
+[82.550s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver
+[82.657s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_motor_driver)
+[82.659s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/victor/Desktop/Ros2_ws/build/ros2_motor_driver
+[82.682s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver' for CMake module files
+[82.686s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver' for CMake config files
+[82.689s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_motor_driver', 'cmake_prefix_path')
+[82.690s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/cmake_prefix_path.ps1'
+[82.694s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/cmake_prefix_path.dsv'
+[82.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/cmake_prefix_path.sh'
+[82.702s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib'
+[82.703s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_motor_driver', 'ld_library_path_lib')
+[82.704s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/ld_library_path_lib.ps1'
+[82.707s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/ld_library_path_lib.dsv'
+[82.709s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/ld_library_path_lib.sh'
+[82.711s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/bin'
+[82.712s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib/pkgconfig/ros2_motor_driver.pc'
+[82.713s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib/python3.10/site-packages'
+[82.715s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/bin'
+[82.717s] INFO:colcon.colcon_core.shell:Creating package script '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.ps1'
+[82.724s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.dsv'
+[82.729s] INFO:colcon.colcon_core.shell:Creating package script '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.sh'
+[82.733s] INFO:colcon.colcon_core.shell:Creating package script '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.bash'
+[82.738s] INFO:colcon.colcon_core.shell:Creating package script '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.zsh'
+[82.743s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/colcon-core/packages/ros2_motor_driver)
+[82.746s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_motor_driver)
+[82.747s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver' for CMake module files
+[82.750s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver' for CMake config files
+[82.753s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_motor_driver', 'cmake_prefix_path')
+[82.754s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/cmake_prefix_path.ps1'
+[82.756s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/cmake_prefix_path.dsv'
+[82.758s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/cmake_prefix_path.sh'
+[82.761s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib'
+[82.762s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_motor_driver', 'ld_library_path_lib')
+[82.763s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/ld_library_path_lib.ps1'
+[82.765s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/ld_library_path_lib.dsv'
+[82.767s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/hook/ld_library_path_lib.sh'
+[82.769s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/bin'
+[82.770s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib/pkgconfig/ros2_motor_driver.pc'
+[82.770s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib/python3.10/site-packages'
+[82.772s] Level 1:colcon.colcon_core.environment:checking '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/bin'
+[82.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.ps1'
+[82.777s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.dsv'
+[82.780s] INFO:colcon.colcon_core.shell:Creating package script '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.sh'
+[82.782s] INFO:colcon.colcon_core.shell:Creating package script '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.bash'
+[82.784s] INFO:colcon.colcon_core.shell:Creating package script '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/ros2_motor_driver/package.zsh'
+[82.786s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/share/colcon-core/packages/ros2_motor_driver)
+[82.788s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[82.789s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[82.789s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[82.790s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[82.791s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[82.793s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/victor/Desktop/Ros2_ws/install/local_setup.ps1'
+[82.798s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/victor/Desktop/Ros2_ws/install/_local_setup_util_ps1.py'
+[82.806s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/victor/Desktop/Ros2_ws/install/setup.ps1'
+[82.812s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/victor/Desktop/Ros2_ws/install/local_setup.sh'
+[82.816s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/victor/Desktop/Ros2_ws/install/_local_setup_util_sh.py'
+[82.819s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/victor/Desktop/Ros2_ws/install/setup.sh'
+[82.825s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/victor/Desktop/Ros2_ws/install/local_setup.bash'
+[82.828s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/victor/Desktop/Ros2_ws/install/setup.bash'
+[82.834s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/victor/Desktop/Ros2_ws/install/local_setup.zsh'
+[82.838s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/victor/Desktop/Ros2_ws/install/setup.zsh'

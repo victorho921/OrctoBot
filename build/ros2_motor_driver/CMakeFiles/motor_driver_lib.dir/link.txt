@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O2 -g -DNDEBUG -shared -Wl,-soname,libmotor_driver_lib.so -o libmotor_driver_lib.so CMakeFiles/motor_driver_lib.dir/src/motordriver.cpp.o  -Wl,-rpath,"\$ORIGIN/../../lib" -lpigpio -lpthread 

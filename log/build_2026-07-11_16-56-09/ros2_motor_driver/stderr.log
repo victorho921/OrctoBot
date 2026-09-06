@@ -1,0 +1,7 @@
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type differential_controller::DifferentialController::write(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:240:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kleft_target_rad_sec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  240 |   double [01;35m[Kleft_target_rad_sec[m[K = left_wheel_velocity_command_;
+      |          [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:241:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kright_target_rad_sec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  241 |   double [01;35m[Kright_target_rad_sec[m[K = right_wheel_velocity_command_;
+      |          [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K

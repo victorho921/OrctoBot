@@ -1,0 +1,339 @@
+[0.000000] (-) TimerEvent: {}
+[0.001592] (-) JobUnselected: {'identifier': 'mpu6050driver'}
+[0.002182] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.002684] (ros2_motor_driver) JobQueued: {'identifier': 'ros2_motor_driver', 'dependencies': OrderedDict()}
+[0.002883] (ros2_motor_driver) JobStarted: {'identifier': 'ros2_motor_driver'}
+[0.043924] (ros2_motor_driver) JobProgress: {'identifier': 'ros2_motor_driver', 'progress': 'cmake'}
+[0.047581] (ros2_motor_driver) JobProgress: {'identifier': 'ros2_motor_driver', 'progress': 'build'}
+[0.051185] (ros2_motor_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver', '--', '-j4', '-l4'], 'cwd': '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_HK:en'), ('USER', 'victor'), ('SSH_CLIENT', '192.168.50.65 59523 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/victor/.vscode-server/cli/servers/Stable-5264f2156cbcd7aea5fd004d29eaa10209155d66/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/victor/.vscode-server/cli/servers/Stable-5264f2156cbcd7aea5fd004d29eaa10209155d66/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/victor'), ('TERM_PROGRAM_VERSION', '1.128.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-0718f070-b24e-485b-8879-75a6b12093db.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/victor/.vscode-server/cli/servers/Stable-5264f2156cbcd7aea5fd004d29eaa10209155d66/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/victor/.vscode-server/cli/servers/Stable-5264f2156cbcd7aea5fd004d29eaa10209155d66/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'victor'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/victor/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/victor/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/victor/.vscode-server/cli/servers/Stable-5264f2156cbcd7aea5fd004d29eaa10209155d66/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cc60029b71.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '4ae78a70affae1aa8408e83b45506e35'), ('SSH_CONNECTION', '192.168.50.65 59523 192.168.50.175 22'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/victor/Desktop/Ros2_ws/install/robot_bringup:/home/victor/Desktop/Ros2_ws/install/ros2_motor_driver:/home/victor/Desktop/Ros2_ws/install/mpu6050driver:/opt/ros/humble')]), 'shell': False}
+[0.098633] (-) TimerEvent: {}
+[0.199341] (-) TimerEvent: {}
+[0.291399] (ros2_motor_driver) StdoutLine: {'line': b'[ 50%] Built target motor_driver_lib\n'}
+[0.299557] (-) TimerEvent: {}
+[0.359405] (ros2_motor_driver) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ros2_motor_driver\x1b[0m\n'}
+[0.399722] (-) TimerEvent: {}
+[0.500593] (-) TimerEvent: {}
+[0.543967] (ros2_motor_driver) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/ros2_motor_driver.dir/src/differential_controller.cpp.o\x1b[0m\n'}
+[0.600813] (-) TimerEvent: {}
+[0.701632] (-) TimerEvent: {}
+[0.802358] (-) TimerEvent: {}
+[0.903082] (-) TimerEvent: {}
+[1.003781] (-) TimerEvent: {}
+[1.104483] (-) TimerEvent: {}
+[1.205196] (-) TimerEvent: {}
+[1.305895] (-) TimerEvent: {}
+[1.406590] (-) TimerEvent: {}
+[1.507291] (-) TimerEvent: {}
+[1.607982] (-) TimerEvent: {}
+[1.708658] (-) TimerEvent: {}
+[1.809375] (-) TimerEvent: {}
+[1.910057] (-) TimerEvent: {}
+[2.010745] (-) TimerEvent: {}
+[2.111464] (-) TimerEvent: {}
+[2.212222] (-) TimerEvent: {}
+[2.313010] (-) TimerEvent: {}
+[2.413725] (-) TimerEvent: {}
+[2.514448] (-) TimerEvent: {}
+[2.615147] (-) TimerEvent: {}
+[2.715817] (-) TimerEvent: {}
+[2.816570] (-) TimerEvent: {}
+[2.917272] (-) TimerEvent: {}
+[3.017962] (-) TimerEvent: {}
+[3.118755] (-) TimerEvent: {}
+[3.219458] (-) TimerEvent: {}
+[3.320177] (-) TimerEvent: {}
+[3.421030] (-) TimerEvent: {}
+[3.521696] (-) TimerEvent: {}
+[3.622391] (-) TimerEvent: {}
+[3.723228] (-) TimerEvent: {}
+[3.823914] (-) TimerEvent: {}
+[3.924604] (-) TimerEvent: {}
+[4.025416] (-) TimerEvent: {}
+[4.126167] (-) TimerEvent: {}
+[4.226854] (-) TimerEvent: {}
+[4.327531] (-) TimerEvent: {}
+[4.428233] (-) TimerEvent: {}
+[4.529015] (-) TimerEvent: {}
+[4.629744] (-) TimerEvent: {}
+[4.730432] (-) TimerEvent: {}
+[4.831183] (-) TimerEvent: {}
+[4.931904] (-) TimerEvent: {}
+[5.032576] (-) TimerEvent: {}
+[5.133341] (-) TimerEvent: {}
+[5.234274] (-) TimerEvent: {}
+[5.334940] (-) TimerEvent: {}
+[5.435623] (-) TimerEvent: {}
+[5.536528] (-) TimerEvent: {}
+[5.637333] (-) TimerEvent: {}
+[5.738033] (-) TimerEvent: {}
+[5.838780] (-) TimerEvent: {}
+[5.939717] (-) TimerEvent: {}
+[6.040602] (-) TimerEvent: {}
+[6.141349] (-) TimerEvent: {}
+[6.242074] (-) TimerEvent: {}
+[6.342767] (-) TimerEvent: {}
+[6.443451] (-) TimerEvent: {}
+[6.544144] (-) TimerEvent: {}
+[6.644841] (-) TimerEvent: {}
+[6.745756] (-) TimerEvent: {}
+[6.846460] (-) TimerEvent: {}
+[6.947286] (-) TimerEvent: {}
+[7.048280] (-) TimerEvent: {}
+[7.149081] (-) TimerEvent: {}
+[7.249855] (-) TimerEvent: {}
+[7.350637] (-) TimerEvent: {}
+[7.451463] (-) TimerEvent: {}
+[7.552233] (-) TimerEvent: {}
+[7.653052] (-) TimerEvent: {}
+[7.753787] (-) TimerEvent: {}
+[7.854562] (-) TimerEvent: {}
+[7.955329] (-) TimerEvent: {}
+[8.056126] (-) TimerEvent: {}
+[8.156936] (-) TimerEvent: {}
+[8.257705] (-) TimerEvent: {}
+[8.358545] (-) TimerEvent: {}
+[8.459398] (-) TimerEvent: {}
+[8.560176] (-) TimerEvent: {}
+[8.661057] (-) TimerEvent: {}
+[8.761794] (-) TimerEvent: {}
+[8.862536] (-) TimerEvent: {}
+[8.963341] (-) TimerEvent: {}
+[9.064173] (-) TimerEvent: {}
+[9.164999] (-) TimerEvent: {}
+[9.265822] (-) TimerEvent: {}
+[9.366682] (-) TimerEvent: {}
+[9.467508] (-) TimerEvent: {}
+[9.568315] (-) TimerEvent: {}
+[9.669124] (-) TimerEvent: {}
+[9.770016] (-) TimerEvent: {}
+[9.870876] (-) TimerEvent: {}
+[9.971659] (-) TimerEvent: {}
+[10.072477] (-) TimerEvent: {}
+[10.173338] (-) TimerEvent: {}
+[10.274154] (-) TimerEvent: {}
+[10.374945] (-) TimerEvent: {}
+[10.475734] (-) TimerEvent: {}
+[10.576593] (-) TimerEvent: {}
+[10.677548] (-) TimerEvent: {}
+[10.778462] (-) TimerEvent: {}
+[10.879263] (-) TimerEvent: {}
+[10.980054] (-) TimerEvent: {}
+[11.080986] (-) TimerEvent: {}
+[11.181802] (-) TimerEvent: {}
+[11.282565] (-) TimerEvent: {}
+[11.383353] (-) TimerEvent: {}
+[11.484176] (-) TimerEvent: {}
+[11.585019] (-) TimerEvent: {}
+[11.685802] (-) TimerEvent: {}
+[11.786675] (-) TimerEvent: {}
+[11.887554] (-) TimerEvent: {}
+[11.988350] (-) TimerEvent: {}
+[12.089214] (-) TimerEvent: {}
+[12.189989] (-) TimerEvent: {}
+[12.290759] (-) TimerEvent: {}
+[12.391573] (-) TimerEvent: {}
+[12.492366] (-) TimerEvent: {}
+[12.593160] (-) TimerEvent: {}
+[12.693941] (-) TimerEvent: {}
+[12.794731] (-) TimerEvent: {}
+[12.895541] (-) TimerEvent: {}
+[12.996353] (-) TimerEvent: {}
+[13.097216] (-) TimerEvent: {}
+[13.198008] (-) TimerEvent: {}
+[13.298790] (-) TimerEvent: {}
+[13.399571] (-) TimerEvent: {}
+[13.500351] (-) TimerEvent: {}
+[13.601174] (-) TimerEvent: {}
+[13.701943] (-) TimerEvent: {}
+[13.802752] (-) TimerEvent: {}
+[13.903557] (-) TimerEvent: {}
+[14.004351] (-) TimerEvent: {}
+[14.105150] (-) TimerEvent: {}
+[14.205929] (-) TimerEvent: {}
+[14.306705] (-) TimerEvent: {}
+[14.407592] (-) TimerEvent: {}
+[14.508451] (-) TimerEvent: {}
+[14.609249] (-) TimerEvent: {}
+[14.710012] (-) TimerEvent: {}
+[14.810804] (-) TimerEvent: {}
+[14.911580] (-) TimerEvent: {}
+[15.012364] (-) TimerEvent: {}
+[15.113151] (-) TimerEvent: {}
+[15.213946] (-) TimerEvent: {}
+[15.314729] (-) TimerEvent: {}
+[15.415516] (-) TimerEvent: {}
+[15.516309] (-) TimerEvent: {}
+[15.617081] (-) TimerEvent: {}
+[15.717912] (-) TimerEvent: {}
+[15.818747] (-) TimerEvent: {}
+[15.919729] (-) TimerEvent: {}
+[16.020523] (-) TimerEvent: {}
+[16.121331] (-) TimerEvent: {}
+[16.222251] (-) TimerEvent: {}
+[16.323064] (-) TimerEvent: {}
+[16.423916] (-) TimerEvent: {}
+[16.524777] (-) TimerEvent: {}
+[16.625628] (-) TimerEvent: {}
+[16.726424] (-) TimerEvent: {}
+[16.827227] (-) TimerEvent: {}
+[16.928025] (-) TimerEvent: {}
+[17.028796] (-) TimerEvent: {}
+[17.129616] (-) TimerEvent: {}
+[17.230389] (-) TimerEvent: {}
+[17.331184] (-) TimerEvent: {}
+[17.431941] (-) TimerEvent: {}
+[17.532711] (-) TimerEvent: {}
+[17.633522] (-) TimerEvent: {}
+[17.734288] (-) TimerEvent: {}
+[17.835103] (-) TimerEvent: {}
+[17.935886] (-) TimerEvent: {}
+[18.036698] (-) TimerEvent: {}
+[18.137523] (-) TimerEvent: {}
+[18.238314] (-) TimerEvent: {}
+[18.339095] (-) TimerEvent: {}
+[18.439873] (-) TimerEvent: {}
+[18.540675] (-) TimerEvent: {}
+[18.641524] (-) TimerEvent: {}
+[18.742296] (-) TimerEvent: {}
+[18.843071] (-) TimerEvent: {}
+[18.943874] (-) TimerEvent: {}
+[19.044651] (-) TimerEvent: {}
+[19.145482] (-) TimerEvent: {}
+[19.246247] (-) TimerEvent: {}
+[19.347014] (-) TimerEvent: {}
+[19.447747] (-) TimerEvent: {}
+[19.468690] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::return_type differential_controller::DifferentialController::read(const rclcpp::Time&, const rclcpp::Duration&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.469811] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:247:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[Kcatch\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[19.471129] (ros2_motor_driver) StderrLine: {'line': b'  247 |   \x1b[01;31m\x1b[K}\x1b[m\x1b[K\n'}
+[19.471724] (ros2_motor_driver) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[19.472250] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:247:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[19.472802] (ros2_motor_driver) StderrLine: {'line': b'  247 |   \x1b[01;31m\x1b[K}\x1b[m\x1b[K\n'}
+[19.473441] (ros2_motor_driver) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[19.474076] (ros2_motor_driver) StderrLine: {'line': b'      |   \x1b[32m\x1b[K(\x1b[m\x1b[K\n'}
+[19.474569] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:247:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected type-specifier before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[19.475046] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:246:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[19.475578] (ros2_motor_driver) StderrLine: {'line': b'  246 |     }\n'}
+[19.476169] (ros2_motor_driver) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[19.476696] (ros2_motor_driver) StderrLine: {'line': b'      |      \x1b[32m\x1b[K)\x1b[m\x1b[K\n'}
+[19.478412] (ros2_motor_driver) StderrLine: {'line': b'  247 |   \x1b[32m\x1b[K}\x1b[m\x1b[K\n'}
+[19.479121] (ros2_motor_driver) StderrLine: {'line': b'      |   \x1b[32m\x1b[K~\x1b[m\x1b[K   \n'}
+[19.480120] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:247:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[19.480710] (ros2_motor_driver) StderrLine: {'line': b'  247 |   \x1b[01;31m\x1b[K}\x1b[m\x1b[K\n'}
+[19.481466] (ros2_motor_driver) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[19.482088] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:247:3:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kno return statement in function returning non-void [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type\x07-Wreturn-type\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[19.482736] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:\x1b[m\x1b[K At global scope:\n'}
+[19.483314] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:248:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id before \xe2\x80\x98\x1b[01m\x1b[Kcatch\x1b[m\x1b[K\xe2\x80\x99\n'}
+[19.483668] (ros2_motor_driver) StderrLine: {'line': b'  248 |   \x1b[01;31m\x1b[Kcatch\x1b[m\x1b[K (boost::system::system_error& e)\n'}
+[19.483976] (ros2_motor_driver) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[19.484276] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:253:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id before \xe2\x80\x98\x1b[01m\x1b[Kreturn\x1b[m\x1b[K\xe2\x80\x99\n'}
+[19.484568] (ros2_motor_driver) StderrLine: {'line': b'  253 |   \x1b[01;31m\x1b[Kreturn\x1b[m\x1b[K hardware_interface::return_type::OK;\n'}
+[19.484933] (ros2_motor_driver) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[19.485265] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:271:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KDifferentialController\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[19.485638] (ros2_motor_driver) StderrLine: {'line': b'  271 | hardware_interface::return_type \x1b[01;31m\x1b[KDifferentialController\x1b[m\x1b[K::write(\n'}
+[19.485957] (ros2_motor_driver) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.544308] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Khardware_interface::return_type write(const rclcpp::Time&, const rclcpp::Duration&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.545323] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:275:32:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kleft_wheel_velocity_command_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[19.546081] (ros2_motor_driver) StderrLine: {'line': b'  275 |   double left_target_rad_sec = \x1b[01;31m\x1b[Kleft_wheel_velocity_command_\x1b[m\x1b[K;\n'}
+[19.546614] (ros2_motor_driver) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.547930] (-) TimerEvent: {}
+[19.616885] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:276:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kright_wheel_velocity_command_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[19.618025] (ros2_motor_driver) StderrLine: {'line': b'  276 |   double right_target_rad_sec = \x1b[01;31m\x1b[Kright_wheel_velocity_command_\x1b[m\x1b[K;\n'}
+[19.618652] (ros2_motor_driver) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.643679] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:279:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kleft_motor\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[19.644506] (ros2_motor_driver) StderrLine: {'line': b'  279 |   \x1b[01;31m\x1b[Kleft_motor\x1b[m\x1b[K->setSpeed(left_target_rad_sec);\n'}
+[19.645090] (ros2_motor_driver) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.648149] (-) TimerEvent: {}
+[19.671149] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:280:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kright_motor\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[19.671914] (ros2_motor_driver) StderrLine: {'line': b'  280 |   \x1b[01;31m\x1b[Kright_motor\x1b[m\x1b[K->setSpeed(right_target_rad_sec);\n'}
+[19.672379] (ros2_motor_driver) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.672803] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:\x1b[m\x1b[K At global scope:\n'}
+[19.673303] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:285:51:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KDifferentialController\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[19.673753] (ros2_motor_driver) StderrLine: {'line': b'  285 | std::vector<hardware_interface::CommandInterface> \x1b[01;31m\x1b[KDifferentialController\x1b[m\x1b[K::export_command_interfaces()\n'}
+[19.674242] (ros2_motor_driver) StderrLine: {'line': b'      |                                                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.748342] (-) TimerEvent: {}
+[19.753261] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<hardware_interface::CommandInterface> export_command_interfaces()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.754077] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:291:64:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kleft_wheel_velocity_command_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[19.754787] (ros2_motor_driver) StderrLine: {'line': b'  291 |       "left_wheel_joint", hardware_interface::HW_IF_VELOCITY, &\x1b[01;31m\x1b[Kleft_wheel_velocity_command_\x1b[m\x1b[K));\n'}
+[19.755469] (ros2_motor_driver) StderrLine: {'line': b'      |                                                                \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.824828] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:295:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kright_wheel_velocity_command_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[19.825534] (ros2_motor_driver) StderrLine: {'line': b'  295 |       "right_wheel_joint", hardware_interface::HW_IF_VELOCITY, &\x1b[01;31m\x1b[Kright_wheel_velocity_command_\x1b[m\x1b[K));\n'}
+[19.826019] (ros2_motor_driver) StderrLine: {'line': b'      |                                                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.826795] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:\x1b[m\x1b[K At global scope:\n'}
+[19.827294] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:300:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KDifferentialController\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[19.827748] (ros2_motor_driver) StderrLine: {'line': b'  300 | std::vector<hardware_interface::StateInterface> \x1b[01;31m\x1b[KDifferentialController\x1b[m\x1b[K::export_state_interfaces()\n'}
+[19.828177] (ros2_motor_driver) StderrLine: {'line': b'      |                                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.848554] (-) TimerEvent: {}
+[19.902466] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<hardware_interface::StateInterface> export_state_interfaces()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.903286] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:306:64:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kleft_wheel_velocity_state_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[19.903864] (ros2_motor_driver) StderrLine: {'line': b'  306 |       "left_wheel_joint", hardware_interface::HW_IF_VELOCITY, &\x1b[01;31m\x1b[Kleft_wheel_velocity_state_\x1b[m\x1b[K));\n'}
+[19.904453] (ros2_motor_driver) StderrLine: {'line': b'      |                                                                \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.948736] (-) TimerEvent: {}
+[19.965474] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:308:64:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kleft_wheel_position_state_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[19.966326] (ros2_motor_driver) StderrLine: {'line': b'  308 |       "left_wheel_joint", hardware_interface::HW_IF_POSITION, &\x1b[01;31m\x1b[Kleft_wheel_position_state_\x1b[m\x1b[K));\n'}
+[19.966881] (ros2_motor_driver) StderrLine: {'line': b'      |                                                                \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[20.033336] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:312:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kright_wheel_velocity_state_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[20.034236] (ros2_motor_driver) StderrLine: {'line': b'  312 |       "right_wheel_joint", hardware_interface::HW_IF_VELOCITY, &\x1b[01;31m\x1b[Kright_wheel_velocity_state_\x1b[m\x1b[K));\n'}
+[20.034793] (ros2_motor_driver) StderrLine: {'line': b'      |                                                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[20.048955] (-) TimerEvent: {}
+[20.099136] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:314:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kright_wheel_position_state_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[20.100241] (ros2_motor_driver) StderrLine: {'line': b'  314 |       "right_wheel_joint", hardware_interface::HW_IF_POSITION, &\x1b[01;31m\x1b[Kright_wheel_position_state_\x1b[m\x1b[K));\n'}
+[20.101074] (ros2_motor_driver) StderrLine: {'line': b'      |                                                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[20.101613] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:\x1b[m\x1b[K At global scope:\n'}
+[20.102075] (ros2_motor_driver) StderrLine: {'line': b'\x1b[01m\x1b[K/home/victor/Desktop/Ros2_ws/src/ros2_motor_driver/src/differential_controller.cpp:319:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected declaration before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[20.102536] (ros2_motor_driver) StderrLine: {'line': b'  319 | \x1b[01;31m\x1b[K}\x1b[m\x1b[K\n'}
+[20.102964] (ros2_motor_driver) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[20.149129] (-) TimerEvent: {}
+[20.249907] (-) TimerEvent: {}
+[20.350693] (-) TimerEvent: {}
+[20.451480] (-) TimerEvent: {}
+[20.552288] (-) TimerEvent: {}
+[20.653216] (-) TimerEvent: {}
+[20.754078] (-) TimerEvent: {}
+[20.854905] (-) TimerEvent: {}
+[20.955781] (-) TimerEvent: {}
+[21.056556] (-) TimerEvent: {}
+[21.157367] (-) TimerEvent: {}
+[21.258259] (-) TimerEvent: {}
+[21.359030] (-) TimerEvent: {}
+[21.459796] (-) TimerEvent: {}
+[21.560586] (-) TimerEvent: {}
+[21.661430] (-) TimerEvent: {}
+[21.762307] (-) TimerEvent: {}
+[21.863081] (-) TimerEvent: {}
+[21.963882] (-) TimerEvent: {}
+[22.064652] (-) TimerEvent: {}
+[22.165459] (-) TimerEvent: {}
+[22.266214] (-) TimerEvent: {}
+[22.366994] (-) TimerEvent: {}
+[22.467760] (-) TimerEvent: {}
+[22.568549] (-) TimerEvent: {}
+[22.669341] (-) TimerEvent: {}
+[22.770150] (-) TimerEvent: {}
+[22.870915] (-) TimerEvent: {}
+[22.971710] (-) TimerEvent: {}
+[23.072471] (-) TimerEvent: {}
+[23.173278] (-) TimerEvent: {}
+[23.274028] (-) TimerEvent: {}
+[23.374805] (-) TimerEvent: {}
+[23.475637] (-) TimerEvent: {}
+[23.576456] (-) TimerEvent: {}
+[23.677283] (-) TimerEvent: {}
+[23.778049] (-) TimerEvent: {}
+[23.878842] (-) TimerEvent: {}
+[23.979623] (-) TimerEvent: {}
+[24.080414] (-) TimerEvent: {}
+[24.181323] (-) TimerEvent: {}
+[24.282655] (-) TimerEvent: {}
+[24.383544] (-) TimerEvent: {}
+[24.484324] (-) TimerEvent: {}
+[24.585090] (-) TimerEvent: {}
+[24.685860] (-) TimerEvent: {}
+[24.786655] (-) TimerEvent: {}
+[24.887570] (-) TimerEvent: {}
+[24.918772] (ros2_motor_driver) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ros2_motor_driver.dir/build.make:76: CMakeFiles/ros2_motor_driver.dir/src/differential_controller.cpp.o] Error 1\n'}
+[24.919685] (ros2_motor_driver) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ros2_motor_driver.dir/all] Error 2\n'}
+[24.920376] (ros2_motor_driver) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[24.927213] (ros2_motor_driver) CommandEnded: {'returncode': 2}
+[24.987703] (-) TimerEvent: {}
+[25.021600] (ros2_motor_driver) JobEnded: {'identifier': 'ros2_motor_driver', 'rc': 2}
+[25.034470] (-) EventReactorShutdown: {}
