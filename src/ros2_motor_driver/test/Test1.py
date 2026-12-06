@@ -3,13 +3,13 @@ from time import sleep
 
 # --- Pin Setup (BCM Numbering) ---
 # Motor A Controls
-# PWM_A = PWMOutputDevice(12)  # Speed control (0.0 to 1.0)
-# AIN1 = DigitalOutputDevice(23) # Direction pin 1
-# AIN2 = DigitalOutputDevice(24) # Direction pin 2
+PWM_A = PWMOutputDevice(12)  # Speed control (0.0 to 1.0)
+AIN1 = DigitalOutputDevice(23) # Direction pin 1
+AIN2 = DigitalOutputDevice(24) # Direction pin 2
 
-PWM_A = PWMOutputDevice(1)  # Speed control (0.0 to 1.0)
-AIN1 = DigitalOutputDevice(17) # Direction pin 1
-AIN2 = DigitalOutputDevice(27) # Direction pin 2
+# PWM_A = PWMOutputDevice(1)  # Speed control (0.0 to 1.0)
+# AIN1 = DigitalOutputDevice(17) # Direction pin 1
+# AIN2 = DigitalOutputDevice(27) # Direction pin 2
 # # Standby Pin
 STBY = DigitalOutputDevice(22)
 
@@ -42,15 +42,15 @@ try:
     
     while True:
         # print("Moving Forward at 60% speed")
-        motor_forward(0.6)
-        sleep(3)
+        motor_forward(0.03)
+        # sleep(3)
         
-        print("Stopping")
-        motor_stop()
-        sleep(1)
+        # print("Stopping")
+        # motor_stop()
+        # sleep(1)
 
-        motor_forward(0.1)
-        sleep(3)
+        # motor_forward(0.1)
+        # sleep(3)
         
         # print("Moving Backward at 100% speed")
         # motor_backward(0.1)

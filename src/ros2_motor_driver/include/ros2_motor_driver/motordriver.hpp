@@ -34,6 +34,27 @@ private:
     bool is_initialized_;
 };
 
+class PID {
+public:
+    PID(double kp, double ki, double kd, double out_min = -1.0, double out_max = 1.0);
+
+    void setGains(double kp, double ki, double kd);
+
+    void reset();
+
+    // setpoint and measured in the same units (RPM). dt in seconds.
+    double compute(double setpoint, double measured, double dt);
+
+private:
+    double kp_, ki_, kd_;
+    double out_min_, out_max_;
+    double integral_;
+    double prev_measured_;
+    double last_output_;
+    bool first_;
+};
+
 } // namespace motor_driver
+
 
 #endif // ROS2_MOTOR_DRIVER__MOTORDRIVER_HPP_

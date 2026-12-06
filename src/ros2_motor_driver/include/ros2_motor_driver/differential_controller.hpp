@@ -4,6 +4,7 @@
 #include <memory>
 #include <string>
 #include <vector>
+#include <chrono>
 
 
 #include "hardware_interface/hardware_info.hpp"
@@ -27,6 +28,7 @@ namespace differential_controller
 {
 class DifferentialController : public hardware_interface::SystemInterface
 {
+
 public:
   hardware_interface::CallbackReturn on_init(
     const hardware_interface::HardwareInfo & info) override;
@@ -55,6 +57,8 @@ private:
 
   std::unique_ptr<motor_driver::MotorHardware> left_motor;
   std::unique_ptr<motor_driver::MotorHardware> right_motor;
+  std::unique_ptr<motor_driver::PID> left_pid_;
+  std::unique_ptr<motor_driver::PID> right_pid_;
 
   boost::asio::io_context io_context_;
   boost::asio::serial_port serial_{io_context_};
@@ -68,6 +72,7 @@ private:
 
   double left_rpm_ = 0.0;
   double right_rpm_ = 0.0;
+  std::chrono::steady_clock::time_point last_rx_time_{};
 
   double last_left_rpm_ = 0.0;
   double last_right_rpm_ = 0.0;
@@ -81,7 +86,9 @@ private:
   double right_wheel_velocity_state_ = 0.0;
   double right_wheel_position_state_ = 0.0;
 
-  const double MAX_WHEEL_SPEED_RAD_S = 5.0;
+  // Max wheel speed can be defined based on the motor specifications and gear ratio.
+  // theoretical RPM/ gear ratio * 2 * pi / 60  
+  const double MAX_WHEEL_SPEED_RAD_S = 2.617;
 };
 
 } 

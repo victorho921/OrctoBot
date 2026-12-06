@@ -17,7 +17,7 @@ int main() {
         return -1;
     }
 
-    std::cout << "Testing Forward Motion at 40% speed with live RPM monitoring..." << std::endl;
+    std::cout << "Testing Forward Motion at 20% speed with live RPM monitoring..." << std::endl;
     motor1.setSpeed(0.2);
     motor2.setSpeed(0.2);
     // 0.6 is the maximum speed for accuarte encoder reading 

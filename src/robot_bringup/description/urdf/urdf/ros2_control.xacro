@@ -11,19 +11,6 @@
     
     <ros2_control name="RobotSystem" type="system">
 
-    
-        <!-- <hardware>
-            <plugin>ros2_motor_driver/DifferentialController</plugin>
-            <param name="stby_pin">${hw_config['motor_pins']['stby_pin']}</param>
-      
-            <param name="left_pwm_pin">${hw_config['motor_pins']['left']['pwm']}</param>
-            <param name="left_for_dir_pin">${hw_config['motor_pins']['left']['forward']}</param>
-            <param name="left_bck_dir_pin">${hw_config['motor_pins']['left']['backward']}</param>
-
-            <param name="right_pwm_pin">${hw_config['motor_pins']['right']['pwm']}</param>
-            <param name="right_for_dir_pin">${hw_config['motor_pins']['right']['forward']}</param>
-            <param name="right_bck_dir_pin">${hw_config['motor_pins']['right']['backward']}</param>
-        </hardware> -->
 
         <hardware>
             <plugin>ros2_motor_driver/DifferentialController</plugin>

@@ -17,6 +17,8 @@ def generate_launch_description():
     xacro_file = os.path.join(get_package_share_directory(bringup_package), 'description', 'urdf', 'urdf', 'core.urdf.xacro')
     hardware_config_file = os.path.join(get_package_share_directory(bringup_package), 'config', 'hardware_config.yaml')
     joy_params = os.path.join(get_package_share_directory(bringup_package),'config','joystick_params.yaml')
+    ekf_params = os.path.join(get_package_share_directory(bringup_package),'config','ekf.yaml')
+    twist_mux_params = os.path.join(get_package_share_directory(bringup_package),'config','twist_mux.yaml')
 
 
     robot_description_raw = Command([
@@ -70,7 +72,15 @@ def generate_launch_description():
             executable='teleop_node',
             name='teleop_node',
             parameters=[joy_params, {'use_sim_time': False}],
-            remappings=[('/cmd_vel','/diff_drive_controller/cmd_vel')]
+            remappings=[('/cmd_vel','/cmd_vel_joy')]
+         )
+
+    twist_mux = Node(
+            package='twist_mux',
+            executable='twist_mux',
+            name='twist_mux',
+            parameters=[twist_mux_params],
+            remappings=[('/cmd_vel_out','/diff_drive_controller/cmd_vel_unstamped')]
          )
 
     imu = IncludeLaunchDescription(
@@ -81,7 +91,7 @@ def generate_launch_description():
 
     rplidar = IncludeLaunchDescription(
         PythonLaunchDescriptionSource([os.path.join(
-            get_package_share_directory(rplidar_package), 'launch', 'rplidar_a1_launch.py'  
+            get_package_share_directory(rplidar_package), 'launch', 'rplidar_c1_launch.py'  
         )]),
         launch_arguments={
             'serial_port': '/dev/ttyUSB0',
@@ -91,6 +101,15 @@ def generate_launch_description():
         }.items()
     )
 
+    ekf = Node(
+        package='robot_localization',
+        executable='ekf_node',
+        name='ekf_filter_node',
+        output='screen',
+        parameters=[ekf_params,{'use_sim_time': False}],
+    )
+
+
     return LaunchDescription([
         robot_state_publisher,
         controller_manager,
@@ -98,13 +117,8 @@ def generate_launch_description():
         diff_drive_spawner,
         joy_node,
         teleop_node,
+        twist_mux,
         imu,
-        rplidar
+        rplidar,
+        ekf
     ])
-
-# To launch 
-# sudo env "PATH=$PATH" "PYTHONPATH=$PYTHONPATH" "LD_LIBRARY_PATH=$LD_LIBRARY_PATH" "AMENT_PREFIX_PATH=$AMENT_PREFIX_PATH" ros2 launch robot_bringup bringup.launch.py
-# sudo -E bash -c "source /opt/ros/humble/setup.bash && source ~/Desktop/Ros2_ws/install/setup.bash && ros2 launch slam_toolbox online_async_launch.py slam_params_file:=./src/robot_bringup/config/default_mapper_params_online_async.yaml use_sim_time:=false"
-
-# To publish cmd_vel
-# ros2 topic pub /diff_drive_controller/cmd_vel geometry_msgs/msg/TwistStamped "{header: {stamp: {sec: 0, nanosec: 0}, frame_id: 'base_link'}, twist: {linear: {x: 0.2, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}}" -r 10

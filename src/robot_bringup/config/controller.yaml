@@ -1,6 +1,7 @@
 controller_manager:
   ros__parameters:
-    update_rate: 30  # Hz
+    
+    update_rate: 50  # Hz
 
     diff_drive_controller:
       type: diff_drive_controller/DiffDriveController
@@ -10,44 +11,38 @@ controller_manager:
 
 diff_drive_controller:
   ros__parameters:
-    # left_wheel_names: ["left_wheel_joint"]
-    # right_wheel_names: ["right_wheel_joint"]
-    
-    left_wheel_names: ["right_wheel_joint"]
-    right_wheel_names: ["left_wheel_joint"]
+    use_stamped_vel: false
 
-    # Robot Physical Parameters (Update these with your physical specs!)
-    wheel_separation: 0.297  # Distance between wheels in meters
-    wheel_radius: 0.0335    # Wheel radius in meters
+    left_wheel_names: ["left_wheel_joint"]
+    right_wheel_names: ["right_wheel_joint"]
 
-    # Odometry Settings
-    enable_odom_tf: true    # false for ekf 
+    wheel_separation: 0.297  
+    wheel_radius: 0.0335   
+
+    enable_odom_tf: false    # false for ekf 
     odom_frame_id: odom
     base_frame_id: base_link
 
-    # Command interface requirements
     command_interfaces:
       - velocity
     state_interfaces:
       - position
       - velocity
 
-
-    # Velocity and Acceleration Limits (Speed Lists)
     linear:
       x:
         has_velocity_limits: true
-        max_velocity: 0.3        # Maximum speed forward/backward (m/s)
-        min_velocity: -0.3       # Maximum speed in reverse (m/s)
+        max_velocity: 1.0        # m/s
+        min_velocity: -0.01      # m/s
         has_acceleration_limits: true
-        max_acceleration: 1.0    # m/s^2
-        min_acceleration: -1.0   # m/s^2
+        max_acceleration: 0.1    # m/s^2
+        min_acceleration: -0.1   # m/s^2
 
     angular:
       z:
         has_velocity_limits: true
-        max_velocity: 2.0        # Maximum rotation speed (rad/s)
-        min_velocity: -2.0       # Minimum rotation speed (rad/s)
+        max_velocity: 0.05        # rad/s
+        min_velocity: -0.05       # rad/s
         has_acceleration_limits: true
-        max_acceleration: 4.0    # rad/s^2
-        min_acceleration: -4.0   # rad/s^2
+        max_acceleration: 0.1    # rad/s^2
+        min_acceleration: -0.1   # rad/s^2

@@ -1,19 +1,19 @@
 joy_node:
   ros__parameters:
     device_id: 0
-    deadzone: 0.05
+    deadzone: 0.15
     autorepeat_rate: 20.0
     
 
 teleop_node:
   ros__parameters:
-    publish_stamped_twist: true
+    publish_stamped_twist: false
     frame_id: "base_link"
   
     axis_linear:
       x: 1
     scale_linear:
-      x: 0.5
+      x: 0.08
     scale_linear_turbo:
       x: 1.0
 
@@ -26,6 +26,5 @@ teleop_node:
 
 
     enable_button: 4
-    enable_turbo_button: 5
 
     require_enable_button: true
