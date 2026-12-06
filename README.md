@@ -84,17 +84,36 @@ ros2 run rviz2 rviz2
 
 ## Troubles that I ran into
 - Remote Monitoring in WSL2
-  - I used WSL2 with 22.04 Ubuntu, After included the "export ROS_DOMAIN_ID=0" in both machines bashrc file. Need to ensure the wsl2 is updated that support UDP broadcasting. Can be check with 
+  - I used WSL2 with 22.04 Ubuntu, After included the "export ROS_DOMAIN_ID=0" in both machines bashrc file. Need to ensure the wsl2 support UDP broadcasting. It can be checked with 
   ```bash
-  ros2
+  # Check Active UDP Sockets in WSL2
+  ss -ulnp 
+
+  # If no sockets found, update wsl 
+  wsl --update
+
+  # To test UDP boardcasting, open two terminal and type commands separately
+  # Terminal 1
+  nc -ul -p 9999
+  # Terminal 2
+  echo "hello udp" | nc -u -w1 127.0.0.1 9999
+   
+  # Terminal 1 should respond with hello udp 
   ```
-- Error when launching rplidar
-  - Power supply problem
+
+
 - Why need sudo to launch the robot
-  - i am using GPIO library to control the motor hence 
+  - I am using GPIO library to control the motor which require root access 
+
+
+- Raspberry pi 4 does not have enough bandwidth for remote monitoring when Slam toolbox and Nav2 are running together
+  - I just use a long ethernet cable for testing
+  - Might be worth buying a separate internet USB
+
 
 ## To do list
 - [x] Complete base project setup
+- [] Add PID control to motor firmware
 - [] Test remote control with [Nav2_GUI](https://github.com/victorho921/Custom-ROS2-AGV-GUI)
 - [] Setup MQTT dashboard
 - [] Change low level controller from arduino to raspberry pi pico to enhance encoding performance
