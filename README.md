@@ -20,6 +20,10 @@ OrctoBot feature different submodules to achieve autonomous driving.
 - **Autonomous Navigation:** Configured to work seamlessly with Nav2 for slam_toolbox mapping, costmaps, and waypoint trajectory planning.
 
 ## Demo
+<video width="640" controls>
+  <source src="doc/video/Mapping_Demo.mp4" type="video/mp4">
+</video>
+Room Mapping with SlamToolbox and controlled with Xbox controller
 
 ## Hardware Specification
 | Component | Specification | Details / Interfaces |
@@ -114,10 +118,10 @@ ros2 run rviz2 rviz2
 ## To do list
 - [x] Complete base project setup
 - [] Add PID control to motor firmware
-- [] Test remote control with [Nav2_GUI](https://github.com/victorho921/Custom-ROS2-AGV-GUI)
+<!-- - [] Test remote control with [Nav2_GUI](https://github.com/victorho921/Custom-ROS2-AGV-GUI)
 - [] Setup MQTT dashboard
 - [] Change low level controller from arduino to raspberry pi pico to enhance encoding performance
-- [] Create custom PCB to enclose all the submodule sensor
+- [] Create custom PCB to enclose all the submodule sensor -->
 
 
 ## License
@@ -126,4 +130,4 @@ This workspace uses MIT-style licenses for its packages. See each package for ex
 
 ## Author
 
-Built by [Victor Yeung](https://github.com/victorho921), a robot enthusiast who is struggling with life. 
+Built by [Victor Yeung](https://github.com/victorho921), a robot enthusiast who try to make a little progress after a long day of work. 
