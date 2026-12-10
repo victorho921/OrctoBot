@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver/libmotor_driver_lib.so" "/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver/libros2_motor_driver.so" "TARGETS" "motor_driver_lib" "ros2_motor_driver" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "lib/ros2_motor_driver")
