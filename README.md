@@ -5,8 +5,8 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat)
 
 <p align="center">
-  <img src="doc/images/AMR_V2.jpg" height="200" width="45%">
-  <img src="doc/images/AMR_V2_render.png" height="200" width="45%">
+  <img src="doc/images/AMR_V2.jpg" height="300" width="45%">
+  <img src="doc/images/AMR_V2_render.png" height="300" width="45%">
 </p>
 
 ## Overview
@@ -20,9 +20,9 @@ OrctoBot feature different submodules to achieve autonomous driving.
 - **Autonomous Navigation:** Configured to work seamlessly with Nav2 for slam_toolbox mapping, costmaps, and waypoint trajectory planning.
 
 ## Demo
-<video width="640" controls>
-  <source src="doc/video/Mapping_Demo.mp4" type="video/mp4">
-</video>
+
+https://github.com/user-attachments/assets/ac434ef6-ad84-4918-a999-56cd4069c29d
+
 Room Mapping with SlamToolbox and controlled with Xbox controller
 
 ## Hardware Specification
