@@ -5,12 +5,6 @@
 
 namespace motor_driver {
 
-// Initialize the static atomic variable
-// std::atomic<int32_t> MotorHardware::global_ticks_{0};
-// int MotorHardware::encoder_a = 0; 
-// int MotorHardware::encoder_b = 0; 
-// std::atomic<int> MotorHardware::last_encoded{0};
-
 MotorHardware::MotorHardware(int pwm_pin, int for_dir_pin, int bck_dir_pin)
     : pwm_pin_(pwm_pin), for_dir_pin_(for_dir_pin), bck_dir_pin_(bck_dir_pin),
       is_initialized_(false) {

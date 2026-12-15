@@ -89,6 +89,13 @@ private:
   // Max wheel speed can be defined based on the motor specifications and gear ratio.
   // theoretical RPM/ gear ratio * 2 * pi / 60  
   const double MAX_WHEEL_SPEED_RAD_S = 2.617;
+
+  bool new_sample_{false};
+  double sample_dt_{0.0};
+  double left_duty_{0.0};
+  double right_duty_{0.0};
+  int left_dir_{0};
+  int right_dir_{0};
 };
 
 } 

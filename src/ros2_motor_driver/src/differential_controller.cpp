@@ -61,20 +61,15 @@ hardware_interface::CallbackReturn DifferentialController::on_init(
     left_motor = std::make_unique<motor_driver::MotorHardware>(left_pwm, left_for, left_bck);
     right_motor = std::make_unique<motor_driver::MotorHardware>(right_pwm, right_for, right_bck);
 
-    left_pid_ = std::make_unique<motor_driver::PID>(0.0, 0.0, 0.0, -0.5, 0.5);  
-    right_pid_ = std::make_unique<motor_driver::PID>(0.0, 0.0, 0.0, -0.5, 0.5);
+    left_pid_ = std::make_unique<motor_driver::PID>(0.002, 0.005, 0.0, -0.45, 0.45);  
+    right_pid_ = std::make_unique<motor_driver::PID>(0.002, 0.005, 0.0, -0.45, 0.45);
 
-    // testing use
-    double kp = 0.01;
-    double ki = 0.01;
-    double kd = 0.0;
+  //   RCLCPP_INFO(
+  // rclcpp::get_logger("DifferentialController"),
+  // "PID Gains - Kp: %.4f, Ki: %.4f, Kd: %.4f", kp, ki, kd);
 
-    RCLCPP_INFO(
-  rclcpp::get_logger("DifferentialController"),
-  "PID Gains - Kp: %.4f, Ki: %.4f, Kd: %.4f", kp, ki, kd);
-
-    left_pid_->setGains(kp, ki, kd);
-    right_pid_->setGains(kp, ki, kd);
+  //   left_pid_->setGains(kp, ki, kd);
+  //   right_pid_->setGains(kp, ki, kd);
 
     node_ = std::make_shared<rclcpp::Node>("hardware_interface_utility_node");
     rpm_pub_ = node_->create_publisher<std_msgs::msg::Float64MultiArray>("/motor_rpms", 10);
@@ -147,6 +142,13 @@ hardware_interface::CallbackReturn DifferentialController::on_configure(
 hardware_interface::CallbackReturn DifferentialController::on_activate(
   const rclcpp_lifecycle::State & /*previous_state*/)
 {
+  left_pid_->reset();
+  right_pid_->reset();
+  left_duty_ = 0.0;
+  right_duty_ = 0.0;
+  new_sample_ = false;
+  last_rx_time_ = std::chrono::steady_clock::now();
+
   if (serial_.is_open())
   {
     std::this_thread::sleep_for(std::chrono::milliseconds(300));
@@ -191,11 +193,14 @@ hardware_interface::CallbackReturn DifferentialController::on_deactivate(
 
 hardware_interface::return_type DifferentialController::read(
   const rclcpp::Time & /*time*/, const rclcpp::Duration & period)
-{ 
+{
   if (!serial_.is_open())
   {
     return hardware_interface::return_type::OK;
   }
+
+  bool got_sample = false;
+  constexpr double RPM_TO_RADS = 0.10471975;
 
   try
   {
@@ -214,7 +219,8 @@ hardware_interface::return_type DifferentialController::read(
         std::string line = serial_buffer_.substr(0, newline_pos);
         serial_buffer_.erase(0, newline_pos + 1);
 
-        if (!line.empty() && line.back() == '\r') {
+        if (!line.empty() && line.back() == '\r') 
+        {
           line.pop_back();
         }
 
@@ -228,136 +234,106 @@ hardware_interface::return_type DifferentialController::read(
 
             last_left_rpm_  = left_rpm;
             last_right_rpm_ = right_rpm;
-            // last_left_rpm_ = -last_left_rpm_;
 
-            // Update velocities whenever new serial data is parsed
-            left_wheel_velocity_state_  = -left_rpm * 0.104719755; 
-            right_wheel_velocity_state_ = right_rpm * 0.104719755;
-
-            last_rx_time_ = std::chrono::steady_clock::now();
-            // RCLCPP_INFO(
-            //   rclcpp::get_logger("DifferentialController"),
-            //   "Parsed velocities - Left: %f, Right: %f", left_wheel_velocity_state_, right_wheel_velocity_state_
-            // );
+            got_sample = true;
           }
-          catch (const std::exception& e) {
-            RCLCPP_WARN_THROTTLE(
-              rclcpp::get_logger("DifferentialController"), 
-              *node_->get_clock(), 1000, 
-              "Error parsing serial values: %s", e.what());
-          }
+          catch (const std::exception& e){}
+        }
+        if (serial_buffer_.size() > 1024) 
+        {
+          serial_buffer_.clear();
         }
       }
     }
   }
-  catch (const boost::system::system_error& e) 
+  catch(const boost::system::system_error& e)
   {
-    RCLCPP_WARN_THROTTLE(
-      rclcpp::get_logger("DifferentialController"), 
-      *node_->get_clock(), 1000, 
-      "Boost read error: %s", e.what());
+    RCLCPP_WARN(
+      rclcpp::get_logger("DifferentialController"),
+      "Serial buffer overflow; clearing buffer.");
   }
 
-  // 🟢 INTEGRATE POSITION EVERY CONTROL CYCLE (Runs at full 100Hz loop rate)
+  if (got_sample)
+  {
+    const auto now = std::chrono::steady_clock::now();
+    sample_dt_ = std::min(std::chrono::duration<double>(now - last_rx_time_).count(), 0.2); // Cap at 200ms to avoid large jumps
+    last_rx_time_ = now;
+    new_sample_ = true;
+
+    left_wheel_velocity_state_  = -last_left_rpm_ * RPM_TO_RADS; 
+    right_wheel_velocity_state_ = last_right_rpm_ * RPM_TO_RADS;
+  }
+
   left_wheel_position_state_  += left_wheel_velocity_state_ * period.seconds();
   right_wheel_position_state_ += right_wheel_velocity_state_ * period.seconds();
 
   return hardware_interface::return_type::OK;
 }
 
-// hardware_interface::return_type DifferentialController::write(
-//   const rclcpp::Time & /*time*/, const rclcpp::Duration & period)
-// {
-//   // double dt = period.seconds();
-//   // if (dt <= 0.0 || dt > 0.2){ dt = 0.02;}
-
-//   // const double left_duty  = computeDuty(left_pid_,  left_wheel_velocity_command_,  left_wheel_velocity_state_,  dt);
-//   // const double right_duty = computeDuty(right_pid_, right_wheel_velocity_command_, right_wheel_velocity_state_, dt);
-
-//   // left_motor->setSpeed(left_duty);
-//   // right_motor->setSpeed(right_duty);
-
-
-//   // Read the active target velocities loaded by diff_drive_controller
-//   double left_target_rad_sec = left_wheel_velocity_command_;
-//   double right_target_rad_sec = right_wheel_velocity_command_;
-
-//   double left_norm  = left_target_rad_sec  / MAX_WHEEL_SPEED_RAD_S;
-//   double right_norm = right_target_rad_sec / MAX_WHEEL_SPEED_RAD_S;
-
-//   constexpr double MIN_DUTY = 0.15;   // find this empirically — smallest duty that reliably turns the wheel from rest
-
-//   auto apply_deadband = [&](double norm) {
-//     if (std::abs(norm) < 1e-4) return 0.0;                 // true zero stays zero
-//     double mag = MIN_DUTY + std::abs(norm) * (1.0 - MIN_DUTY);
-//     return std::copysign(mag, norm);
-//   };
-
-//   left_norm  = apply_deadband(left_norm);
-//   right_norm = apply_deadband(right_norm);
-
-//   // // Pass them straight to your Pi's hardware pins via pigpio
-//   left_motor->setSpeed(left_norm);
-//   right_motor->setSpeed(right_norm);
-  
-//   return hardware_interface::return_type::OK;
-// }
 
 hardware_interface::return_type DifferentialController::write(
-  const rclcpp::Time & /*time*/, const rclcpp::Duration & period)
+  const rclcpp::Time &, const rclcpp::Duration &)
 {
-  double dt = period.seconds();
-  if (dt <= 0.0 || dt > 0.2) { dt = 0.01; }
+  constexpr double RADS_TO_RPM = 60.0 / (2.0 * M_PI);
+  constexpr double MIN_DUTY = 0.05;
+  constexpr double MAX_DUTY = 0.45;
 
-  constexpr double MIN_DUTY = 0.03;  // smallest duty that turns the wheel from rest
+  const bool feedback_ok =
+    (std::chrono::steady_clock::now() - last_rx_time_) < std::chrono::milliseconds(250);
 
-  // Encoder data must be recent, otherwise the PID is controlling on stale numbers
-  const auto age = std::chrono::steady_clock::now() - last_rx_time_;
-  const bool feedback_ok = age < std::chrono::milliseconds(250);
-
-  if (!feedback_ok)
-  {
-    RCLCPP_WARN_THROTTLE(
-      rclcpp::get_logger("DifferentialController"), *node_->get_clock(), 2000,
-      "No recent encoder data; stopping motors.");
+  if (!feedback_ok) {
+    RCLCPP_WARN_THROTTLE(rclcpp::get_logger("DifferentialController"),
+      *node_->get_clock(), 2000, "No recent encoder data; stopping motors.");
+    left_pid_->reset();  right_pid_->reset();
+    left_duty_ = right_duty_ = 0.0;
+    left_dir_ = right_dir_ = 0;
+    new_sample_ = false;
+    left_motor->setSpeed(0.0);
+    right_motor->setSpeed(0.0);
+    return hardware_interface::return_type::OK;
   }
 
-  auto compute_duty = [&](motor_driver::PID & pid, double cmd_rad_s, double meas_rad_s) -> double
+  auto update = [&](motor_driver::PID & pid, double cmd_rad_s, double meas_rad_s,
+                    double & duty, int & dir)
   {
-    const double norm = cmd_rad_s / MAX_WHEEL_SPEED_RAD_S;
+    const double target_rpm = cmd_rad_s * RADS_TO_RPM;
+    const double meas_rpm   = meas_rad_s * RADS_TO_RPM;
 
-    // Commanded stop: zero output and clear the integral so it doesn't creep
-    if (std::abs(norm) < 1e-4 || !feedback_ok)
-    {
-      pid.reset();
-      return 0.0;
+    if (std::abs(target_rpm) < 0.5) 
+    {  
+      pid.reset();  
+      duty = 0.0;  
+      dir = 0;
+      return;
     }
+    const int new_dir = target_rpm > 0.0 ? 1 : -1;
+    if (new_dir != dir) { pid.reset(); dir = new_dir; }
 
-    double duty = norm + pid.compute(cmd_rad_s, meas_rad_s, dt);
-  
-    if (duty * norm < 0.0)
-    {
-      duty = 0.0;
-    }
-    if (std::abs(meas_rad_s) < 0.3)
-    {
-      duty = std::copysign(std::max(std::abs(duty), MIN_DUTY), norm);
-    }
+    if (!new_sample_) { return; }          // no new encoder data: keep last duty
 
-    return std::clamp(duty, -1.0, 1.0);
+    const double out = pid.compute(target_rpm, meas_rpm, sample_dt_);
+    if (out * target_rpm <= 0.0) 
+    {
+      duty = 0.0;                          // overshoot: coast
+    } 
+    else 
+    {
+      duty = std::copysign(std::clamp(std::max(std::abs(out), MIN_DUTY), 0.0, MAX_DUTY), out);
+    }
   };
 
+  update(*left_pid_,  left_wheel_velocity_command_,  left_wheel_velocity_state_,  left_duty_,  left_dir_);
+  update(*right_pid_, right_wheel_velocity_command_, right_wheel_velocity_state_, right_duty_, right_dir_);
+  new_sample_ = false;
 
-  double left_duty  = compute_duty(*left_pid_,  left_wheel_velocity_command_,  left_wheel_velocity_state_);
-  double right_duty = compute_duty(*right_pid_, right_wheel_velocity_command_, right_wheel_velocity_state_);
+  left_motor->setSpeed(left_duty_);
+  right_motor->setSpeed(right_duty_);
 
-  left_motor->setSpeed(left_duty);
-  right_motor->setSpeed(right_duty);
-
-  RCLCPP_INFO_THROTTLE(
-    rclcpp::get_logger("DifferentialController"), *node_->get_clock(), 500,
-    "Left cmd: %.3f rad/s, meas: %.3f rad/s, duty: %.3f",
-    left_wheel_velocity_command_, left_wheel_velocity_state_, left_duty);
+  RCLCPP_INFO_THROTTLE(rclcpp::get_logger("DifferentialController"),
+    *node_->get_clock(), 500,
+    "L cmd %.1f meas %.1f duty %.3f | R cmd %.1f meas %.1f duty %.3f (rpm)",
+    left_wheel_velocity_command_ * RADS_TO_RPM, left_wheel_velocity_state_ * RADS_TO_RPM, left_duty_,
+    right_wheel_velocity_command_ * RADS_TO_RPM, right_wheel_velocity_state_ * RADS_TO_RPM, right_duty_);
 
   return hardware_interface::return_type::OK;
 }

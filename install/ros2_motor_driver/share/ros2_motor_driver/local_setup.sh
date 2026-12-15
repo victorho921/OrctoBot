@@ -1,1 +1,0 @@
-/home/victor/Desktop/Ros2_ws/build/ros2_motor_driver/ament_cmake_environment_hooks/local_setup.sh
