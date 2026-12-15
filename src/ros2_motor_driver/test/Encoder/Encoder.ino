@@ -10,7 +10,7 @@ volatile long rightTicks = 0;
 
 // --- Timing and RPM Constants ---
 unsigned long lastRPMCheckTime = 0;
-const unsigned long RPM_INTERVAL = 50; // Calculate RPM every 100ms
+const unsigned long RPM_INTERVAL = 50;
 
 // Ticks per full wheel turn (500 PPR * 34 Gear Ratio * 2x Mode)
 const float TICKS_PER_REV = 17000.0; 
@@ -81,13 +81,6 @@ void loop() {
       float rpmLeft = ((float)deltaLeft / TICKS_PER_REV) / timeElapsedMinutes;
       float rpmRight = ((float)deltaRight / TICKS_PER_REV) / timeElapsedMinutes;
 
-      // Format: L_TICKS,L_RPM | R_TICKS,R_RPM
-      // Serial.print(" L_RPM:");
-      // Serial.print(rpmLeft, 1);
-      
-      // Serial.print(" R_RPM:");
-      // Serial.println(rpmRight, 1);
-
       // Format: L_RPM,R_RPM (e.g. "125.4,56.2")
       Serial.print(rpmLeft, 1);
       Serial.print(",");
@@ -102,7 +95,6 @@ void loop() {
 
 
 void readLeftEncoder() {
-  // Read Pin 2 (Port D, Bit 2) and Pin 12 (Port B, Bit 4)
   boolean stateA = (PIND & B00000100) >> 2;
   boolean stateB = (PINB & B00010000) >> 4;
   
@@ -117,7 +109,6 @@ void readLeftEncoder() {
 }
 
 void readRightEncoder() {
-  // Read Pin 2 (Port D, Bit 2) and Pin 12 (Port B, Bit 4)
   boolean stateA = (PIND & B00001000) >> 3;
   boolean stateB = (PINB & B00100000) >> 5;
   
