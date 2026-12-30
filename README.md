@@ -18,12 +18,31 @@ OrctoBot feature different submodules to achieve autonomous driving.
 - **Motor Driver Interface (`motor_driver`):** C++/Python nodes handling differential-drive velocity commands, encoder feedback processing, and serial/CAN motor control.
 - **IMU & Sensor Drivers (`mpu_driver`):** Hardware driver parsing 6-DOF IMU acceleration/gyroscope data and publishing standard ROS 2 `sensor_msgs/msg/Imu` messages.
 - **Autonomous Navigation:** Configured to work seamlessly with Nav2 for slam_toolbox mapping, costmaps, and waypoint trajectory planning.
+- **Object Finder:**  Detects object with depth camera, measures the distance and marks them on the map in RViz.
 
 ## Demo
 
-https://github.com/user-attachments/assets/ac434ef6-ad84-4918-a999-56cd4069c29d
+<!-- https://github.com/user-attachments/assets/ac434ef6-ad84-4918-a999-56cd4069c29d
 
 Room Mapping with SlamToolbox and controlled with Xbox controller
+
+
+https://github.com/user-attachments/assets/2d8389c9-a3b0-48fe-ae20-977aa08076a4
+
+Robot Localization with AMCL and auto navigation with Nav2 -->
+
+<table>
+  <tr>
+    <td align="center">
+      <video src="https://github.com/user-attachments/assets/ac434ef6-ad84-4918-a999-56cd4069c29d" width="100%" controls></video>
+      <b>Room Mapping with SLAM Toolbox controlled with Xbox Controller</b>
+    </td>
+    <td align="center">
+      <video src="https://github.com/user-attachments/assets/2d8389c9-a3b0-48fe-ae20-977aa08076a4" width="100%" controls></video>
+      <b>Robot Localization with AMCL and autonomous navigation with Nav2</b>
+    </td>
+  </tr>
+</table>
 
 ## Hardware Specification
 | Component | Specification | Details / Interfaces |
@@ -35,14 +54,15 @@ Room Mapping with SlamToolbox and controlled with Xbox controller
 | **Actuators** | WHEELTEC MG370 motor with GMR encoder | Differential drive motors with giant magnetoresistive encoders for wheel odometry feedback. |
 | **IMU Sensor** | MPU6050 | 6-DOF IMU connected for fused odometry. |
 | **Power Supply** | 3S Li-ion USB Battery  | 12V/5V dual voltage output for logic (5V/3A to Pi & Arduino) and high-current motor supply. |
+| **Depth Camera**| Orbbec Gemini 335 | RGB-D camera connected over USB. Color and depth at 640x480, 15 fps, for object finding.|
+
 
 
 ## Prerequisites
 
-- ROS2 installed (supported distros may include Humble, Galactic, Foxy, etc.)
-- `colcon` build tools
-- `nav2`, `slam_toolbox`, or `slam_gmapping` for exploration and mapping demos
-- Hardware drivers for RealSense and RPLIDAR if using physical sensors
+- Ros2 Humble installed 
+- `nav2`, `slam_toolbox` for exploration and mapping demos
+- Hardware drivers for Orbbec and RPLIDAR if using physical sensors
 
 
 ## Installation
@@ -76,13 +96,30 @@ sudo -E bash -c "source /opt/ros/humble/setup.bash && source ~/Desktop/Ros2_ws/i
 sudo -E bash -c "source /opt/ros/humble/setup.bash && source ~/Desktop/Ros2_ws/install/setup.bash && ros2 launch slam_toolbox online_async_launch.py slam_params_file:=./src/robot_bringup/config/default_mapper_params_online_async.yaml use_sim_time:=false"
 
 # Launch Nav2 stack with map
-ros2 launch nav2_bringup bringup_launch.py params_file:=./src/robot_bringup/config/nav2_params.yaml use_sim_time:=false map:=./src/robot_bringup/trial_map_1.yaml
+ros2 launch nav2_bringup bringup_launch.py params_file:=./src/robot_bringup/config/nav2_params.yaml use_sim_time:=false map:=./src/robot_bringup/maps/trial_map_2.yaml
 ```
 
-In the remote computer
+Object Finding
 ```bash
+# Launch the camera; depth must be aligned to the color image
+ros2 launch robot_bringup camera.launch.py depth_registration:=true
+
+# Launch the object finder (looks for shoes)
+ros2 launch object_finder object_finder.launch.py
+
+# Or other objects supported by COCO model
+ros2 launch object_finder object_finder.launch.py model:=coco targets:="chair,bottle"
+```
+
+
+Remote Monitoring
+```bash
+# In the remote computer connected in the same network
 # Run native Rviz with empty configuration
 ros2 run rviz2 rviz2
+
+# See what the object finder detects
+ros2 run rqt_image_view rqt_image_view /object_finder/image/compressed
 ```
 
 
@@ -117,17 +154,17 @@ ros2 run rviz2 rviz2
 
 ## To do list
 - [x] Complete base project setup
-- [] Add PID control to motor firmware
-<!-- - [] Test remote control with [Nav2_GUI](https://github.com/victorho921/Custom-ROS2-AGV-GUI)
-- [] Setup MQTT dashboard
-- [] Change low level controller from arduino to raspberry pi pico to enhance encoding performance
-- [] Create custom PCB to enclose all the submodule sensor -->
+- [x] Add PID control to motor firmware
+- [] Add object finding with camera
+<!-- - [] Test remote control with [Nav2_GUI](https://github.com/victorho921/Custom-ROS2-AGV-GUI) -->
+
 
 
 ## License
 
 This workspace uses MIT-style licenses for its packages. See each package for exact license details.
+The shoe detection model in object_finder is based on Ultralytics YOLOv8 and is licensed under AGPL-3.0.
 
 ## Author
 
-Built by [Victor Yeung](https://github.com/victorho921), a robot enthusiast who try to make a little progress after a long day of work. 
+Built by [Victor Yeung](https://github.com/victorho921), a robot enthusiast who tries to make a little progress after a long day of work. 
