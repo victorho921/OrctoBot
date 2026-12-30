@@ -329,11 +329,11 @@ hardware_interface::return_type DifferentialController::write(
   left_motor->setSpeed(left_duty_);
   right_motor->setSpeed(right_duty_);
 
-  RCLCPP_INFO_THROTTLE(rclcpp::get_logger("DifferentialController"),
-    *node_->get_clock(), 500,
-    "L cmd %.1f meas %.1f duty %.3f | R cmd %.1f meas %.1f duty %.3f (rpm)",
-    left_wheel_velocity_command_ * RADS_TO_RPM, left_wheel_velocity_state_ * RADS_TO_RPM, left_duty_,
-    right_wheel_velocity_command_ * RADS_TO_RPM, right_wheel_velocity_state_ * RADS_TO_RPM, right_duty_);
+  // RCLCPP_INFO_THROTTLE(rclcpp::get_logger("DifferentialController"),
+  //   *node_->get_clock(), 500,
+  //   "L cmd %.1f meas %.1f duty %.3f | R cmd %.1f meas %.1f duty %.3f (rpm)",
+  //   left_wheel_velocity_command_ * RADS_TO_RPM, left_wheel_velocity_state_ * RADS_TO_RPM, left_duty_,
+  //   right_wheel_velocity_command_ * RADS_TO_RPM, right_wheel_velocity_state_ * RADS_TO_RPM, right_duty_);
 
   return hardware_interface::return_type::OK;
 }

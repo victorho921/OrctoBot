@@ -5,7 +5,7 @@
   <joint name="laser_joint" type="fixed">
     <parent link="base_link"/>
     <child link="laser_frame"/>
-    <origin xyz="0.0 0.0 0.15" rpy="0 0 0"/>
+    <origin xyz="0.0 0.0 0.15" rpy="0 0 1.5788"/>
   </joint>
 
   <!-- 2. The Physical LiDAR Link -->

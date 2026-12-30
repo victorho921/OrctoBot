@@ -18,12 +18,16 @@ OrctoBot feature different submodules to achieve autonomous driving.
 - **Motor Driver Interface (`motor_driver`):** C++/Python nodes handling differential-drive velocity commands, encoder feedback processing, and serial/CAN motor control.
 - **IMU & Sensor Drivers (`mpu_driver`):** Hardware driver parsing 6-DOF IMU acceleration/gyroscope data and publishing standard ROS 2 `sensor_msgs/msg/Imu` messages.
 - **Autonomous Navigation:** Configured to work seamlessly with Nav2 for slam_toolbox mapping, costmaps, and waypoint trajectory planning.
+- **Object Finder:** 
 
 ## Demo
 
 https://github.com/user-attachments/assets/ac434ef6-ad84-4918-a999-56cd4069c29d
 
 Room Mapping with SlamToolbox and controlled with Xbox controller
+
+
+Robot Localization with AMCL and auto navigation with Nav2
 
 ## Hardware Specification
 | Component | Specification | Details / Interfaces |
@@ -37,11 +41,12 @@ Room Mapping with SlamToolbox and controlled with Xbox controller
 | **Power Supply** | 3S Li-ion USB Battery  | 12V/5V dual voltage output for logic (5V/3A to Pi & Arduino) and high-current motor supply. |
 
 
+
 ## Prerequisites
 
-- ROS2 installed (supported distros may include Humble, Galactic, Foxy, etc.)
+- ROS2 Humble installed 
 - `colcon` build tools
-- `nav2`, `slam_toolbox`, or `slam_gmapping` for exploration and mapping demos
+- `nav2`, `slam_toolbox` for exploration and mapping demos
 - Hardware drivers for RealSense and RPLIDAR if using physical sensors
 
 
@@ -76,7 +81,7 @@ sudo -E bash -c "source /opt/ros/humble/setup.bash && source ~/Desktop/Ros2_ws/i
 sudo -E bash -c "source /opt/ros/humble/setup.bash && source ~/Desktop/Ros2_ws/install/setup.bash && ros2 launch slam_toolbox online_async_launch.py slam_params_file:=./src/robot_bringup/config/default_mapper_params_online_async.yaml use_sim_time:=false"
 
 # Launch Nav2 stack with map
-ros2 launch nav2_bringup bringup_launch.py params_file:=./src/robot_bringup/config/nav2_params.yaml use_sim_time:=false map:=./src/robot_bringup/trial_map_1.yaml
+ros2 launch nav2_bringup bringup_launch.py params_file:=./src/robot_bringup/config/nav2_params.yaml use_sim_time:=false map:=./src/robot_bringup/maps/trial_map_2.yaml
 ```
 
 In the remote computer
@@ -117,11 +122,10 @@ ros2 run rviz2 rviz2
 
 ## To do list
 - [x] Complete base project setup
-- [] Add PID control to motor firmware
-<!-- - [] Test remote control with [Nav2_GUI](https://github.com/victorho921/Custom-ROS2-AGV-GUI)
-- [] Setup MQTT dashboard
-- [] Change low level controller from arduino to raspberry pi pico to enhance encoding performance
-- [] Create custom PCB to enclose all the submodule sensor -->
+- [x] Add PID control to motor firmware
+- [] Add object finding with camera
+<!-- - [] Test remote control with [Nav2_GUI](https://github.com/victorho921/Custom-ROS2-AGV-GUI) -->
+
 
 
 ## License
